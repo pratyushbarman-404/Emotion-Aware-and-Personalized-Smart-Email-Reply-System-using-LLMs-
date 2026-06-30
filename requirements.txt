@@ -1,0 +1,9 @@
+transformers
+torch
+datasets
+scikit-learn
+pandas
+numpy
+sentence-transformers
+anthropic
+jupyter
