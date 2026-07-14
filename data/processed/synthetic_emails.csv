@@ -1,0 +1,1401 @@
+text,emotion,scenario
+"That's amazing news, I'm beyond thrilled for you!",joy,friends
+"Haha, I'm so down for that, can't wait to see you soon!",joy,friends
+"I've been dying to try that new restaurant, thanks for suggesting it!",joy,friends
+"Yaaas, I'm so excited for our road trip, it's going to be epic!",joy,friends
+"Aww, thanks for the kind words, you're the best!",joy,friends
+"Oh my gosh, I'm so happy to hear that, congratulations!",joy,friends
+"I'm seriously grinning from ear to ear, that's fantastic!",joy,friends
+"You have no idea how much I'm looking forward to it, thanks for planning!",joy,friends
+"That sounds like an absolute blast, count me in!",joy,friends
+"I'm over the moon for you, this is incredible!",joy,friends
+"Hehe, I knew you'd love that gift, glad I got it for you!",joy,friends
+"I'm beyond excited, this is going to be the best summer ever!",joy,friends
+"That's the best thing I've heard all week, thanks for sharing!",joy,friends
+"I'm beaming with joy for you, you deserve it all!",joy,friends
+"This is going to be the highlight of my year, thanks for inviting me!",joy,friends
+"That's amazing news, I'm beyond thrilled for you! Can't wait to hear all about it when we catch up",joy,everyday life update
+"Haha, that's so cool! I'm really happy you finally got to try it out",joy,everyday life update
+"I'm so glad to hear that everything worked out, it's been a long time coming and you totally deserve it",joy,everyday life update
+"Aww, thanks for sharing that with me, it really made my day!",joy,everyday life update
+"Yay, I'm so excited for your trip! You're going to have the time of your life, I just know it",joy,everyday life update
+"That sounds like an absolute blast, I'm a little jealous but mostly just happy for you",joy,everyday life update
+"I've been waiting to hear about this for weeks, thanks for finally filling me in - it's great news!",joy,everyday life update
+"I'm really happy you're doing okay, that was a tough spot to be in and I'm relieved it's behind you now",joy,everyday life update
+"This is the best news I've heard all week, thanks for sharing and brightening up my day",joy,everyday life update
+"You have no idea how happy it makes me to see you pursuing your passion like this, keep it up!",joy,everyday life update
+"I'm beyond excited to meet up and celebrate, it's been far too long",joy,everyday life update
+"That's the best thing I've heard all month, I'm so thrilled for you and can't wait to see what comes next",joy,everyday life update
+"I was a bit worried about you, but it sounds like everything is falling into place and that's just wonderful",joy,everyday life update
+"This is just the kind of update I needed to hear, thanks for putting a big smile on my face",joy,everyday life update
+"I'm so stoked you got the chance to do that, it's been a dream of yours for ages and I'm honored to have been a part of the journey",joy,everyday life update
+"That sounds like so much fun, I'm definitely in for the concert next weekend!",joy,social plans
+"I was thinking the same thing, let's plan a hike for Sunday and make a day of it!",joy,social plans
+"Yay, I've been waiting for what feels like forever for you to come visit, can't wait to show you around!",joy,social plans
+"I'm beyond excited for your party, what can I bring?",joy,social plans
+"Heard back from the others and everyone's a go for the beach trip, it's happening!",joy,social plans
+"Just booked my ticket, see you soon!",joy,social plans
+"That's amazing news, I'm so happy for you, we have to celebrate!",joy,social plans
+"The more the merrier, definitely invite Sarah to join us for dinner!",joy,social plans
+"I've been looking forward to this all week, can't wait for our night out!",joy,social plans
+"Perfect, the park it is then, I'll bring the frisbee!",joy,social plans
+"Sunday brunch sounds like the perfect way to spend the day, love you!",joy,social plans
+"Just checked the weather and it's supposed to be beautiful, perfect for a picnic!",joy,social plans
+"You have no idea how much I need this vacation, thanks for organizing!",joy,social plans
+"The kids are going to love the amusement park, great idea!",joy,social plans
+"I was worried it might be too last minute, but if you're sure it's okay, let's do it!",joy,social plans
+"I'm beyond thrilled that you're coming home for Christmas, it's been way too long since we've all been together!",joy,family
+"That's amazing news about the baby, I'm so happy for you both, can't wait to meet the new addition!",joy,family
+"Yay, I was hoping you could make it to the party, it won't be the same without you!",joy,family
+"I'm so glad to hear that the kids are enjoying summer camp, I was a bit worried they might get homesick.",joy,family
+"Your wedding photos are stunning, you two look so happy and in love, congratulations again!",joy,family
+"I'm over the moon that you're moving back to the city, we'll have to catch up soon!",joy,family
+"That's terrific news about your mom's recovery, I've been thinking about her nonstop and sending positive vibes.",joy,family
+"The grandkids are growing up so fast, I feel like just yesterday they were running around in diapers!",joy,family
+"I'm really looking forward to our family vacation, it's been a while since we've had a chance to relax together.",joy,family
+"Aww, thanks for the birthday wishes, it was such a wonderful day filled with love from all of you!",joy,family
+"Your news about the new job is incredible, I always knew you had it in you, so proud!",joy,family
+"I've been smiling all day thinking about our last family dinner, it was such a wonderful time.",joy,family
+"The pictures of the baby's first steps are adorable, I can watch them over and over!",joy,family
+"That's fantastic about your sister's engagement, I'm beyond happy for her!",joy,family
+"I'm delighted to hear that you're taking a break and focusing on yourself, you deserve it!",joy,family
+"I'm beyond excited that you can make it to the party on Saturday, it wouldn't be the same without you!",joy,social plans
+"That sounds like an amazing idea, I've always wanted to try that new restaurant, let's go this weekend!",joy,social plans
+"Yay, I was hoping you'd be free to meet up, can't wait to catch up and hear all about your trip!",joy,social plans
+"I'm so down for a movie night, what time were you thinking and what movie did you have in mind?",joy,social plans
+"I've been looking forward to this hike all week, thanks for organizing it, I know it's going to be a blast!",joy,social plans
+"Awesome, I was thinking we could check out that new museum exhibit on Sunday, perfect timing!",joy,social plans
+"Yessss, let's do it! I've been wanting to take a road trip for ages, thanks for suggesting it!",joy,social plans
+"So stoked that you can join us for dinner, it's going to be a fantastic night!",joy,social plans
+"That's great news, I was worried we'd have to postpone, but now we can finally make it happen!",joy,social plans
+"I'm thrilled that we can make this work, thanks for being flexible, it means a lot to me!",joy,social plans
+"I've been waiting for this concert for months, and now that you're coming with me, it's going to be even more amazing!",joy,social plans
+"Yay, I was hoping we could plan something fun for my birthday, thanks for taking the lead on this!",joy,social plans
+"I'm really looking forward to trying out that new game with you, it sounds like a lot of fun!",joy,social plans
+"This is going to be the best vacation ever, thanks for planning it and for inviting me along, I owe you one!",joy,social plans
+"I just can't stop smiling, I'm so happy we can finally hang out after all these months, it's long overdue!",joy,social plans
+"Oh my gosh, thank you so much for offering to help me move! I really appreciate it and I know it's going to be a huge help.",joy,personal favor or request
+"I'm beyond thrilled that you're able to dog sit for me while I'm away, I was worried sick about leaving Max behind.",joy,personal favor or request
+"That's amazing news, I'm so happy you're able to lend me your car for the weekend, you're a lifesaver!",joy,personal favor or request
+"I just can't thank you enough for watching the kids for me, it's such a weight off my shoulders and I know they'll have a blast with you.",joy,personal favor or request
+"You have no idea how happy it makes me that you're coming to visit, I've missed you so much since you moved away.",joy,personal favor or request
+"Yay, I'm so glad we could work something out, thanks again for agreeing to help me with the yard work, it's been overwhelming me lately.",joy,personal favor or request
+"Thanks for the awesome birthday gift, I was totally surprised and it really made my day, you're the best!",joy,personal favor or request
+"I'm really looking forward to trying out that new restaurant with you, thanks for suggesting it and making the reservation.",joy,personal favor or request
+"That's so sweet of you to offer, I would love to borrow your bike for the summer, thanks for being so generous.",joy,personal favor or request
+"I'm over the moon that you're able to help me with the house hunting, it's such a big decision and I value your opinion so much.",joy,personal favor or request
+"Aww, thanks for the encouragement, it means a lot to me and I'm feeling much more confident about the party now.",joy,personal favor or request
+"I'm so grateful for your help with the move, it's going to be a huge relief to have some extra hands, thanks again!",joy,personal favor or request
+"Thanks for being such an amazing friend and offering to help me with the fundraiser, I don't know what I'd do without you.",joy,personal favor or request
+"I was a bit worried about how I was going to get everything done, but now that you've offered to help, I'm feeling much more relaxed, thanks!",joy,personal favor or request
+"You're the best, thanks for sending over the recipe, I've been craving that dish for weeks and I'm so excited to try making it myself.",joy,personal favor or request
+"That's amazing news, I'm beyond thrilled for you!",joy,friends
+"Haha, your joke had me laughing out loud, thanks for brightening up my day!",joy,friends
+"I'm so glad you're coming to visit, it's been way too long!",joy,friends
+"Yay, I've been waiting for that movie to come out, let's go see it together!",joy,friends
+"Aww, thanks for the sweet birthday message, it really made my day special!",joy,friends
+"I'm so stoked you're joining us for the concert, it's going to be epic!",joy,friends
+"Your photos from the beach are gorgeous, I'm living vicariously through you!",joy,friends
+"That's the best idea I've heard all week, let's plan a spontaneous road trip!",joy,friends
+"I'm over the moon that you're getting married, I'm honored to be a part of it!",joy,friends
+"Just saw the funniest video and immediately thought of you, can't wait to share it!",joy,friends
+"Your good news is just what I needed to hear, thanks for sharing and making me smile!",joy,friends
+"So excited for our upcoming getaway, it's going to be a blast!",joy,friends
+"You always know how to make me laugh, thanks for the hilarious story!",joy,friends
+"I'm beyond happy for your new job opportunity, you totally deserve it!",joy,friends
+"That's amazing news, I'm beyond thrilled for you! Can't wait to hear more about it.",joy,casual catch-up
+"Haha, that's so cool! I totally forgot about that inside joke, thanks for reminding me",joy,casual catch-up
+"I know, right? I've been listening to that album nonstop since you recommended it",joy,casual catch-up
+"Aww, thanks for thinking of me! I'd love to grab coffee and catch up soon",joy,casual catch-up
+"Yay, I'm so down for that! Let me know when you're free and we can start making plans",joy,casual catch-up
+I'm so happy to hear that everything is going well! You deserve it,joy,casual catch-up
+"That sounds like an incredible experience, I'm a bit jealous but mostly just happy for you",joy,casual catch-up
+"I've been thinking about you too! We're long overdue for a chat, let's schedule a call soon",joy,casual catch-up
+"Awesome, I'll send you the recipe! It's super easy and delicious",joy,casual catch-up
+"Yessss, that's the best idea I've heard all week! Let's make it happen",joy,casual catch-up
+"Ahhh, I'm so excited for you! This is going to be a fantastic opportunity",joy,casual catch-up
+"Hehe, I was just thinking about that the other day! What a great memory",joy,casual catch-up
+"Yay, I'm so glad you liked it! I thought of you as soon as I saw it",joy,casual catch-up
+That's the best news I've heard all month! I'm beaming with joy for you,joy,casual catch-up
+"I'm beyond happy for you, this is just the beginning of amazing things to come",joy,casual catch-up
+"That's amazing news, I'm beyond thrilled for you! Can't wait to catch up in person and hear all about it.",joy,casual catch-up
+"Haha, that sounds like so much fun! I'm really jealous, wish I could've been there too.",joy,casual catch-up
+"I've been thinking about you all day, so glad to hear from you and can't wait to meet up soon.",joy,casual catch-up
+"That's incredible, I always knew you'd achieve your goals! So proud of you.",joy,casual catch-up
+"Yay, I'm so down for that! Let's plan something for next weekend.",joy,casual catch-up
+"Oh my gosh, that's the best thing I've heard all week! You must be over the moon.",joy,casual catch-up
+"I'm so happy for you, this is exactly what you needed. You deserve it!",joy,casual catch-up
+"That sounds like an absolute blast, I'm really looking forward to seeing the photos.",joy,casual catch-up
+"I've been grinning from ear to ear since I read your message, thanks for sharing the good news!",joy,casual catch-up
+"This is exactly the kind of news I needed to brighten up my day, thanks for being you!",joy,casual catch-up
+"I'm beyond excited, this is going to be the best summer ever! Thanks for inviting me.",joy,casual catch-up
+"Aww, thanks so much for thinking of me! That really means a lot to me.",joy,casual catch-up
+"That's the best idea I've heard in ages, let's make it happen ASAP!",joy,casual catch-up
+"I'm so stoked you're coming to visit, it's been far too long! Can't wait to give you a big hug.",joy,casual catch-up
+"This is the perfect way to celebrate, I'm really looking forward to it and can't wait to see you soon.",joy,casual catch-up
+"I'm beyond thrilled to hear that you're coming to visit, can't wait to show you around and catch up!",joy,everyday life update
+"That's amazing news about the new job, I knew you'd nail it! When do you start?",joy,everyday life update
+"Haha, your story about the puppy made my day, I'm so glad you're enjoying having a new furry friend!",joy,everyday life update
+"I'm so happy for you and Alex, your anniversary is coming up, isn't it? Time flies!",joy,everyday life update
+"Yay, I'm so down for a spontaneous road trip, when were you thinking of leaving?",joy,everyday life update
+"Aww, thanks for the update, I've been thinking about you all day and missing you so much!",joy,everyday life update
+"That's the best news I've heard all week, I'm beyond happy for you both, congratulations!",joy,everyday life update
+"I'm over the moon for you, this is exactly what you needed, a fresh start in a new city!",joy,everyday life update
+"Your message put the biggest smile on my face, thanks for sharing your exciting news!",joy,everyday life update
+"I've been waiting to hear about your travel plans, and now I'm even more excited to hear all about it in person!",joy,everyday life update
+"Your photos from the beach are stunning, I'm so jealous, can't wait to hear all about your adventures!",joy,everyday life update
+"I had no idea you'd been learning to paint, your artwork is incredible, you're so talented!",joy,everyday life update
+"That sounds like an absolute blast, I wish I could've been there to join in on the fun, next time for sure!",joy,everyday life update
+"This is the best surprise ever, I was not expecting that at all, wow, just wow!",joy,everyday life update
+"I just can't stop grinning from ear to ear, your update has made my entire day, thanks for sharing!",joy,everyday life update
+"That's amazing news, I'm beyond thrilled for you!",joy,casual catch-up
+"Haha, yeah I totally forgot about that incident, thanks for reminding me, it made my day!",joy,casual catch-up
+"Oh, I'm so glad you liked the gift, I was hoping you'd like the color!",joy,casual catch-up
+"I know, right, it's been way too long, let's catch up soon, maybe over coffee?",joy,casual catch-up
+"Aww, thanks for the compliment, you're always so kind!",joy,casual catch-up
+"Yeah, I've been thinking about planning a trip too, where are you thinking of going?",joy,casual catch-up
+"That sounds like an incredible experience, I'm really happy for you!",joy,casual catch-up
+"Hehe, I've been listening to that song nonstop, great taste!",joy,casual catch-up
+"I'm so down for a movie night, what time were you thinking?",joy,casual catch-up
+"That's fantastic, I've been wanting to try out that new restaurant, let's go together!",joy,casual catch-up
+"Yay, I'm so excited to meet the new addition to your family, send my love!",joy,casual catch-up
+"I've been thinking about you all day, so glad we're finally catching up!",joy,casual catch-up
+"That's the best news I've heard all week, thanks for sharing!",joy,casual catch-up
+"Wow, your photos from the beach look stunning, I'm definitely jealous!",joy,casual catch-up
+"I'm really looking forward to it, it's going to be so much fun, thanks for organizing!",joy,casual catch-up
+"That sounds amazing, I'm beyond excited for you! Can't wait to hear all about it when we catch up",joy,friends
+"Haha, that's so cool! I totally forgot about that inside joke, thanks for reminding me",joy,friends
+"I'm so down for that, let's plan something for next weekend!",joy,friends
+"Yay, I've been waiting for that movie to come out for ages, let's go see it together!",joy,friends
+"Aww, thanks so much for the birthday wishes, you're the best!",joy,friends
+"I know, right? I'm still grinning from ear to ear after that concert",joy,friends
+"That's fantastic news, I'm really happy for you both!",joy,friends
+"Hehe, I can just imagine you trying to cook that, can't wait to see the pics",joy,friends
+"Yessss, let's do it! I've been itching to go on a road trip for months",joy,friends
+"I'm so thrilled you're coming to visit, it's been way too long!",joy,friends
+"Yay, I just booked my ticket for the festival, can't wait to see you there!",joy,friends
+"That's the best news I've heard all week, congratulations!",joy,friends
+"I'm beyond thrilled for you, this is a dream come true!",joy,friends
+"Oh my gosh, that's hilarious, you always know how to make me laugh",joy,friends
+"I'm so stoked we're going to be able to hang out more often now, this is going to be awesome!",joy,friends
+"That's amazing news, I'm beyond thrilled for you!",joy,friends
+"Haha, I'm so down for that, when were you thinking of going?",joy,friends
+"I've been waiting for this moment for months, can't wait to celebrate with you!",joy,friends
+"Yaaas, I'm so excited, it's going to be a blast!",joy,friends
+"Aww, that's so sweet of you, thanks for thinking of me!",joy,friends
+"I'm literally jumping up and down in my seat, this is the best day ever!",joy,friends
+"I know, right, it's like all our dreams are coming true!",joy,friends
+"You have no idea how happy I am for you, this is incredible!",joy,friends
+"Oh my gosh, that sounds like so much fun, count me in!",joy,friends
+"I'm beyond happy for you, you deserve all the happiness in the world!",joy,friends
+"This is the best news I've heard all week, thanks for sharing!",joy,friends
+"I'm grinning from ear to ear, this is just the best!",joy,friends
+"That's the best idea I've heard in ages, let's make it happen!",joy,friends
+"I'm so glad you're excited, I've been counting down the days until we can catch up!",joy,friends
+"This is just the best, I'm so happy we get to experience it together!",joy,friends
+"That's amazing news, thank you so much for agreeing to dog sit for me! I owe you one for sure!",joy,personal favor or request
+"I'm beyond thrilled that you can lend me your car for the weekend, you're a lifesaver!",joy,personal favor or request
+"Haha, of course I can help you move, I'll bring the pizza and my strong back",joy,personal favor or request
+"Your offer to watch the kids for us is incredible, we really appreciate it and can't wait to have a night out",joy,personal favor or request
+"I'm so grateful you're willing to help me with the yard work, it's been overwhelming me for weeks and I couldn't do it without you",joy,personal favor or request
+"That's fantastic, I'm so happy you can make it to my birthday party, it won't be the same without you there!",joy,personal favor or request
+"I'm still trying to come to terms with grandma's passing, it feels like just yesterday we were all together at her place",sadness,family
+"I know, I'm going to miss him so much, it's hard to believe he's really gone",sadness,family
+I was thinking about all the good times we had with mom and it's just sad that she's not here to see the kids grow up,sadness,family
+"Your message made me cry, I'm so sad that we can't be there for the funeral",sadness,family
+"I feel the same way, it's like a part of me is missing without dad here",sadness,family
+"I've been thinking about you and the kids a lot lately, sorry again for your loss",sadness,family
+"It's just not the same without her, I keep expecting her to call or show up at the door",sadness,family
+"I'm so sorry to hear that your sister is struggling, it breaks my heart to see her going through this",sadness,family
+"I wish I could be there to support you, it's hard being so far away when you're hurting",sadness,family
+"Losing a pet is never easy, I'm sad to hear about max",sadness,family
+"I can only imagine how you must be feeling, my heart goes out to you and your family",sadness,family
+"It's been tough for all of us, but we need to stay strong for the kids' sake",sadness,family
+"I'm still in shock, it doesn't feel real that we'll never see him again",sadness,family
+"Your words mean a lot to me, thank you for being there during this difficult time",sadness,family
+"I was just looking at old photos and it brought back so many memories, I'm going to miss her so much",sadness,family
+"I'm so sorry to hear that your mom is going through a tough time, it's really sad to think about her struggling with her health.",sadness,friends
+"I was really looking forward to hanging out this weekend, but I completely understand if you need to cancel - it's just not the same without Alex being there.",sadness,friends
+"I still can't believe it's been a year since we lost John, the memories of him are still so vivid and it's hard to accept he's really gone.",sadness,friends
+"I feel terrible for not being able to make it to the funeral, please know I was thinking of you and your family the whole time.",sadness,friends
+"It's just not fair that you're going through this, you deserve so much better and it's heartbreaking to see you so sad.",sadness,friends
+"I had no idea things were that bad between you and Mike, I'm here for you and I'm so sorry you're hurting like this.",sadness,friends
+"I've been thinking about you nonstop since you told me about the breakup, I'm here to listen whenever you need to talk.",sadness,friends
+"I'm going to miss our weekly catch-ups so much when you move away, it's hard to think about not seeing you every week.",sadness,friends
+"I can only imagine how tough this must be for you, losing your job and your relationship at the same time - that's just too much for anyone to handle.",sadness,friends
+"I wish I could be there in person to give you a hug, but please know I'm here for you and I'm sending all my love.",sadness,friends
+"I'm still trying to process the news about your diagnosis, it's just so surreal and I don't know what to say except I'm here for you.",sadness,friends
+"It breaks my heart to see you so sad about the whole situation, I wish there was something I could do to make it better.",sadness,friends
+"I know we haven't talked in a while, but I've been thinking about you a lot lately and I'm so sorry to hear about your loss.",sadness,friends
+"I feel like I've been a terrible friend for not being more supportive, please forgive me for not being there more for you.",sadness,friends
+"I'm so sad that we won't be able to spend the holidays together this year, it's just not going to be the same without you.",sadness,friends
+"I'm still trying to come to terms with grandma's passing, it feels like just yesterday we were all together at her place",sadness,family
+"I know, I'm really going to miss him, it's hard to believe he's actually gone",sadness,family
+"To be honest, I'm still feeling pretty down about the whole thing, it's just not the same without mom here for the holidays",sadness,family
+"I was thinking about all the good times we had with her and it made me tear up, I'm going to miss her so much",sadness,family
+"It's just really tough right now, I keep expecting to see dad walk through the door and it's hard to accept that he's not coming back",sadness,family
+"I'm so sad that we won't get to spend any more birthdays together, it's just not going to be the same without her",sadness,family
+"I've been feeling lost since the funeral, it's like a part of me is missing",sadness,family
+"I wish I could have spent more time with her before she passed, I'm filled with regret and sadness",sadness,family
+"It's been really hard for me to cope with the loss, I just feel so empty and alone",sadness,family
+"I'm trying to stay strong for the kids, but it's hard when I'm feeling so sad and overwhelmed myself",sadness,family
+"I was looking through some old photos and I found that one of us from last summer, it made me cry",sadness,family
+"I don't know how to help the kids understand what's going on, it's hard to explain something so difficult",sadness,family
+"I feel like a part of our family is missing now, it's just not the same without him",sadness,family
+"I've been thinking about all the things I wanted to say to her but never got the chance, it's really weighing on me",sadness,family
+"It's going to take some time to heal, but for now, I'm just trying to get through each day and remember the good times",sadness,family
+"I'm so sorry to hear that grandma's condition has taken a turn for the worse, I was really hoping she'd be able to make it to the reunion",sadness,family
+"I've been thinking about you nonstop since you told me about the divorce, it's just not fair that you're going through this",sadness,family
+"I miss him too, it's been a year since he passed and it still feels like yesterday that we lost him",sadness,family
+"I had no idea things were that tough for you and the kids, if there's anything I can do to help, please don't hesitate to reach out",sadness,family
+"I'm still trying to process the news, it's just so hard to believe that our family home is being sold",sadness,family
+"I feel like I've been a terrible sister lately, I should be there more often to support you",sadness,family
+"I was really looking forward to spending the holidays with everyone, but I guess that's not happening now",sadness,family
+"I've been thinking about all the good times we had with mom, it's crazy how fast time flies and how much we took for granted",sadness,family
+"It breaks my heart that you're feeling so overwhelmed with caring for dad, we need to figure out a way to get you more help",sadness,family
+"I know we haven't talked in a while, but I was thinking about you and wanted to reach out, how are you doing after everything that's happened?",sadness,family
+"I'm so sad that we can't make it to the funeral, please know that our thoughts are with you and the rest of the family",sadness,family
+"I've been feeling really down lately thinking about how much the family has drifted apart, I wish we could go back to how things used to be",sadness,family
+"I had no idea you were struggling that much after the move, I feel like I should have been more supportive",sadness,family
+"I'm going to miss our Sunday dinners so much, it's hard to believe that era is coming to an end",sadness,family
+"I wish there was something I could do to take away your pain, it's just not fair that you're having to go through this",sadness,family
+"I'm really going to miss you when you move away, it's hard to think about not being able to hang out as often.",sadness,personal favor or request
+"I was looking forward to you coming over for dinner this weekend, but I understand that you need to take care of your family right now.",sadness,personal favor or request
+"I wish I could help you out with the move, but I've got a lot on my plate this month and won't be able to lend a hand.",sadness,personal favor or request
+"I'm so sorry to hear that you're going through a tough time, I feel helpless being so far away and not being able to be there for you.",sadness,personal favor or request
+"I was really counting on you to be my plus one for the wedding, it won't be the same without you.",sadness,personal favor or request
+"I know I asked you to dog sit for me, but I completely understand if you don't feel up to it, I can look into other options.",sadness,personal favor or request
+"I'm going to miss our weekly coffee chats, they've become a highlight of my week.",sadness,personal favor or request
+"I feel terrible that I won't be able to make it to your birthday party, please know that I'm thinking of you and hoping your day is still special.",sadness,personal favor or request
+"I was looking forward to us taking that road trip together, but I guess it's not meant to be this year.",sadness,personal favor or request
+"I'm really disappointed that you won't be able to help me move into my new place, it's going to be a lot harder without your help.",sadness,personal favor or request
+"I know you're busy, but it hurts that you didn't even respond to my invite to get together, I thought we were closer than that.",sadness,personal favor or request
+"I'm heartbroken that I won't be able to attend your graduation, it's a huge milestone and I'm sad to be missing it.",sadness,personal favor or request
+"I was really hoping you could watch the kids for me so I could have a night out, but I understand if you're not comfortable with it.",sadness,personal favor or request
+"I'm so sorry to hear that you're not doing well, I wish I could be there to support you in person.",sadness,personal favor or request
+"I'm going to miss our daily talks, you've been a big part of my life and it's hard to think about not being able to share my thoughts with you every day.",sadness,personal favor or request
+"I'm so sorry to hear that you're going through a tough time, it sounds really overwhelming and I can only imagine how you must feel.",sadness,everyday life update
+"I was really looking forward to meeting up this weekend, but I understand if you need some time to yourself now.",sadness,everyday life update
+"Thanks for letting me know about your mom, I've been thinking about her a lot lately and it's sad to hear her condition isn't improving.",sadness,everyday life update
+"I feel the same way about the move, it's hard to believe we won't be living close to each other anymore.",sadness,everyday life update
+"I had no idea things were that bad, I've been feeling really sad about it too since you told me.",sadness,everyday life update
+"I'm going to miss our weekly coffee dates so much, it's not going to be the same without you here.",sadness,everyday life update
+"Sorry to hear about the breakup, I know how much you cared about him and it's okay to feel sad about it.",sadness,everyday life update
+"I've been thinking about you nonstop since you left, the house feels emptier without you.",sadness,everyday life update
+"I wish I could be there for you in person, but I'm sending all my love and a big hug from here.",sadness,everyday life update
+"I know we didn't always see eye to eye, but I'm really going to miss my aunt and I'm sad she's no longer with us.",sadness,everyday life update
+I can imagine how frustrating and sad it must be to deal with the hospital bills on top of everything else.,sadness,everyday life update
+"I had a feeling something was off when we last spoke, I'm so sorry to hear about your job, that's really tough.",sadness,everyday life update
+"It's hard to believe it's been a year since we lost him, it still feels like yesterday and the sadness hits me at unexpected times.",sadness,everyday life update
+"I'm heartbroken for you, I know how much this meant to you and it's not fair that it had to end like this.",sadness,everyday life update
+"I've been feeling really down about it too, it's like a part of our childhood is gone now that the old park is being demolished.",sadness,everyday life update
+"I'm still trying to come to terms with grandma's passing, it feels like just yesterday we were all together at her house",sadness,family
+"I know, I'm really going to miss her too, she was always so full of life and energy",sadness,family
+"Sorry to hear that you're taking it hard, I've been feeling pretty down myself since dad told us the news",sadness,family
+"I wish I could have been there for you more when mom was sick, I feel so guilty for not being able to do more",sadness,family
+"It's just not the same without him, I keep expecting to see him walk through the door and call out my name",sadness,family
+"I'm so sad that we won't be able to spend the holidays together this year, it's just not going to be the same",sadness,family
+I've been thinking about all the good times we had with grandma and it's just making me miss her even more,sadness,family
+"I don't know how you're coping with everything, I feel like I'm just barely holding it together",sadness,family
+"I'm trying to stay strong for the kids, but it's hard when I'm feeling so sad and overwhelmed myself",sadness,family
+"I just wish there was something we could have done to prevent the accident, it just feels so senseless",sadness,family
+"I'm still in shock, I keep thinking that this is all just some kind of bad dream and that mom will wake up soon",sadness,family
+"I'm really going to miss our family traditions, they just won't be the same without grandma",sadness,family
+"It's hard to believe it's been a year since we lost dad, it feels like just yesterday we were saying goodbye",sadness,family
+"I'm so sorry to hear that you're struggling, I've been feeling really down too and it's nice to know I'm not alone",sadness,family
+"I just feel so lost and alone without him, I don't know how to move on from this",sadness,family
+"I'm so sorry to hear that you're going through a tough time, it sounds really overwhelming",sadness,friends
+"Honestly, I've been feeling pretty down since we last spoke, I miss you guys so much",sadness,friends
+"I was really looking forward to seeing you over the holidays, but I guess that's not happening now",sadness,friends
+"That sounds like a really tough spot to be in, I can imagine how sad you must feel",sadness,friends
+"I'm still trying to process everything that's happened, it's just so surreal and sad",sadness,friends
+I feel like we've all been drifting apart lately and it's making me really sad,sadness,friends
+"I've been thinking about you nonstop since you told me the news, I'm just so sorry",sadness,friends
+"It's hard to believe it's been a year since we lost her, the sadness still feels so fresh",sadness,friends
+"I know I haven't been the best friend lately, but your message really made me realize how much I've been missing you",sadness,friends
+"That's really disappointing news, I was counting on us all being together soon",sadness,friends
+"I can only imagine how you must be feeling right now, my heart goes out to you",sadness,friends
+"It's just not the same without you here, everything feels kinda empty and sad",sadness,friends
+"I'm trying to stay positive, but it's hard when everything seems to be falling apart",sadness,friends
+"I've been feeling really lost and alone since we had that fight, I hope we can work things out soon",sadness,friends
+"I wish I could be there for you in person, but just know that you're not alone in feeling sad right now",sadness,friends
+"I'm so sorry to hear that you're going through a tough time, it sounds really overwhelming.",sadness,everyday life update
+"Thanks for checking in, I've been feeling really down since mom passed away, it's just not the same without her.",sadness,everyday life update
+"I had no idea things were that bad, I feel terrible for not being more supportive when you needed me.",sadness,everyday life update
+"I've been thinking about you nonstop since you told me about the breakup, my heart goes out to you.",sadness,everyday life update
+"Your message made me tear up, I had no idea you were struggling so much with the move.",sadness,everyday life update
+"I'm really going to miss you when you leave, it's hard to accept that you won't be just a short drive away anymore.",sadness,everyday life update
+"I've been feeling really sad lately too, it's like everything is just falling apart and I don't know how to put it back together.",sadness,everyday life update
+"I wish I could be there for you in person, it's hard being so far away when you're going through something like this.",sadness,everyday life update
+"I know I shouldn't be sad, but it's hard not to feel that way when everything reminds me of what we used to have.",sadness,everyday life update
+"I've been trying to stay positive, but it's just really tough right now, thanks for being someone I can talk to.",sadness,everyday life update
+"I feel like I've been walking around in a cloud, nothing seems to be going right and it's all just really depressing.",sadness,everyday life update
+"Sorry I haven't been in touch, I've just been trying to process everything and it's all been a bit too much to handle.",sadness,everyday life update
+"I know it's not the same, but I feel like I lost my best friend when we moved away, it's just not the same without you here.",sadness,everyday life update
+"I'm trying to focus on the good things, but it's hard when all I can think about is what's missing, you know?",sadness,everyday life update
+"I've been putting on a brave face, but honestly, I'm just really sad about how things turned out, I thought we had something real.",sadness,everyday life update
+"I'm still trying to come to terms with grandma's passing, it feels like just yesterday we were all together at her house",sadness,family
+"I know, I'm going to miss him so much, his laughter and stories will always be in my heart",sadness,family
+"It's hard for me to think about the holidays without mom, she always made them so special",sadness,family
+"I'm so sorry to hear that your brother is struggling, it's heartbreaking to see him go through this",sadness,family
+"I've been thinking about our conversation the other day and I have to admit, it made me really sad to think about selling the family home",sadness,family
+"Losing our pet was like losing a member of the family, I'm still not over it",sadness,family
+"It's been tough since dad left, I feel like a part of me is missing",sadness,family
+"I'm sorry I didn't get to spend more time with him before he passed away, it's a regret I'll always carry",sadness,family
+The thought of not being able to see my niece grow up because of the distance is really getting to me,sadness,family
+"I know we haven't talked in a while, but I've been thinking about you and the tough time you're going through with your family, my heart goes out to you",sadness,family
+It's sad to think that our family traditions are slowly fading away as the older generation passes on,sadness,family
+"I've been feeling really down since the argument with my sister, I don't know how to make things right between us",sadness,family
+"I'm going to miss our family gatherings so much when I move away, it's hard to imagine not being able to attend them",sadness,family
+"It's hard to believe it's been a year since we lost our cousin, it still feels like yesterday",sadness,family
+"The family reunion just wasn't the same without you, I wish you could have been there to share in the memories",sadness,family
+"I'm so sorry to hear that you're going through a tough time, it sounds really overwhelming",sadness,everyday life update
+"I was really looking forward to seeing you this weekend, but I understand why you need to cancel",sadness,everyday life update
+"Honestly, I'm still trying to process everything that's happened, it's all feels so surreal",sadness,everyday life update
+"I had no idea things were that bad, I feel like I've been really out of touch",sadness,everyday life update
+"I'm heartbroken for you, I can only imagine how difficult this must be",sadness,everyday life update
+"I've been thinking about you nonstop since you told me the news, I'm still in shock",sadness,everyday life update
+"I feel like I've let you down somehow, I wish I could be there for you more",sadness,everyday life update
+"It's just not fair that you're dealing with this, you deserve so much better",sadness,everyday life update
+"I'm trying to stay positive, but it's hard when everything seems to be falling apart",sadness,everyday life update
+"I'm really going to miss our weekly catch-ups, they always brought me so much joy",sadness,everyday life update
+"I had no idea you were struggling that much, I feel like I should have been more supportive",sadness,everyday life update
+I'm so sad that we won't be able to spend the holidays together this year,sadness,everyday life update
+"It's hard to believe it's been a year since we lost her, it still feels like yesterday",sadness,everyday life update
+"I'm feeling really lost and alone right now, I just wish things could go back to the way they were",sadness,everyday life update
+"I'm trying to be strong for you, but it's hard when I see you hurting so much",sadness,everyday life update
+"I'm so sorry to hear that, it really saddens me to think of you going through this alone.",sadness,friends
+"I've been thinking about what you said, and to be honest, it's been weighing heavily on my mind and making me really sad.",sadness,friends
+"Your news really hit me hard, I'm still trying to process it all and it's making me feel pretty down.",sadness,friends
+"I can only imagine how tough this must be for you, it's sad to think about what you're going through.",sadness,friends
+"I was really looking forward to us hanging out, your cancellation made me really sad.",sadness,friends
+"I feel you, I've been in similar situations and it's just so sad to see it happening to you too.",sadness,friends
+"I had no idea things were this bad, it's sad to hear that you've been struggling so much.",sadness,friends
+"Sorry to hear about your loss, my heart goes out to you and I'm deeply saddened by the news.",sadness,friends
+"I know we can't change the past, but it still makes me sad thinking about what could've been.",sadness,friends
+"I'm here for you, even if it's just to listen, your sadness is palpable and it's affecting me too.",sadness,friends
+"The more I think about it, the sadder I get, I wish there was something I could do to make it better for you.",sadness,friends
+"I can feel the sadness in your words, it's like I'm right there with you feeling the same pain.",sadness,friends
+"I was really counting on your presence, not having you there is going to be really sad for me.",sadness,friends
+"I've been feeling the same way lately, it's comforting to know I'm not alone, yet it's sad that you're going through this.",sadness,friends
+"I remember when things were better, it's sad to see how much has changed and how it's affecting us both.",sadness,friends
+"I'm so sorry to hear that, it sounds like things have been really tough for you lately and I can only imagine how frustrating that must be.",sadness,casual catch-up
+"Honestly, I've been feeling a bit down too since we last caught up, seems like life has been getting in the way of everything.",sadness,casual catch-up
+"I was really looking forward to meeting up, but I guess with everything going on, it's just not the right time, which is really disappointing.",sadness,casual catch-up
+"I feel terrible for not being able to make it to the reunion, I know how much it meant to you and I'm truly sorry I missed it.",sadness,casual catch-up
+"It's hard to believe it's been a year since we last spoke, time really flies and it's sad how we've lost touch.",sadness,casual catch-up
+"I'm still trying to process the news you shared, it's a lot to take in and I'm not sure how to feel about it all.",sadness,casual catch-up
+"Your message really made me think about my own life and how I've been putting off important things, thanks for the wake-up call, I guess.",sadness,casual catch-up
+"I wish I could have been there for you when you needed someone to talk to, sorry again for my absence.",sadness,casual catch-up
+"Sometimes I feel like we're all just drifting apart, and it's sad because I value our friendship so much.",sadness,casual catch-up
+"I've been thinking a lot about the past and all the good times we had, it's funny how nostalgia can be both happy and sad at the same time.",sadness,casual catch-up
+"I'm heartbroken that we won't be able to spend the holidays together this year, it won't be the same without you.",sadness,casual catch-up
+"Your words really touched my heart, and I have to admit, it brought tears to my eyes, thanks for being so honest.",sadness,casual catch-up
+"I know I haven't been the best at keeping in touch, but please know you're always on my mind and I'm sorry for my silence.",sadness,casual catch-up
+"I'm going to miss our tradition of meeting up on Fridays, it's the end of an era and it's hard to let go.",sadness,casual catch-up
+"I've been feeling really isolated lately, and your message made me realize I'm not alone in feeling this way, thanks for reaching out.",sadness,casual catch-up
+"I'm really going to miss you when you move away, it's hard to accept that we won't be able to hang out as often as we do now.",sadness,friends
+"I was thinking about what you said, and I have to admit, it's been really tough for me to see you guys growing apart - we used to have so much fun together.",sadness,friends
+"I'm so sad to hear that your grandma passed away, I know how close you were to her and I can only imagine how you must be feeling.",sadness,friends
+"It breaks my heart to think that we might not be able to make it to your wedding, after all the plans we made and the excitement we shared - I feel like I'm letting you down.",sadness,friends
+"I've been thinking a lot about our conversation the other day, and I'm still feeling pretty down about what happened between you and Alex - it's just not the same without the three of us being close.",sadness,friends
+"Are you kidding me, you think I'm just going to drop everything to help you move again?",anger,everyday life update
+"I'm still fuming about what you said the other day, how could you be so insensitive?",anger,everyday life update
+You have no idea how angry I am that you borrowed my car without asking and got a ticket,anger,everyday life update
+"I don't believe you're actually suggesting that I'm overreacting, you have no idea what I'm going through",anger,everyday life update
+"That's not what we agreed on, you're changing the plans again and it's really frustrating",anger,everyday life update
+I'm so tired of always being the one to initiate plans and then you cancel at the last minute,anger,everyday life update
+"You're really going to blame me for your own mistakes, that's just great",anger,everyday life update
+"I don't know how much more of this I can take, your constant criticism is really getting to me",anger,everyday life update
+"You think it's funny, but I'm still waiting for my money back and it's been months",anger,everyday life update
+"I'm angry because you're not listening to me, you're just doing what you want as usual",anger,everyday life update
+"That's not an apology, that's just you trying to get out of taking responsibility",anger,everyday life update
+"I'm fed up with your excuses, it's always something with you",anger,everyday life update
+"You have no right to be angry, you're the one who messed up in the first place",anger,everyday life update
+"I'm still trying to understand why you would do something like that, it's just so thoughtless",anger,everyday life update
+"Are you kidding me, you think I'd just forgive and forget after what happened at Mom's birthday party?",anger,family
+"I'm still fuming about what you said to me last weekend, how could you be so insensitive?",anger,family
+"Seriously, you're going to bring that up again after all these years, can't you just let it go?",anger,family
+"I don't know how you can expect me to be okay with this, it's completely unfair and I'm not going to stand for it.",anger,family
+"Your excuse for missing Dad's funeral was pathetic, I'm still trying to understand how you could be so heartless.",anger,family
+"That's not what I'm upset about and you know it, stop trying to divert the issue.",anger,family
+"You have no right to be angry with me, you're the one who's been lying this whole time.",anger,family
+How dare you question my loyalty to this family after everything I've done for us.,anger,family
+"I don't appreciate your tone, it's condescending and rude, just like always.",anger,family
+"You're really going to play the victim here, that's rich coming from you.",anger,family
+"What you're saying is not only hurtful but also completely untrue, I won't stand for these lies.",anger,family
+"I'm fed up with your constant criticism and negativity, can't you just be supportive for once?",anger,family
+If you can't be bothered to listen to my side of the story then maybe we shouldn't be talking at all.,anger,family
+"Your lack of effort to resolve this issue is staggering, I'm done trying to make things work with you.",anger,family
+"You're going to regret saying that to me, I'm not someone to be messed with, especially when it comes to my family.",anger,family
+"Are you kidding me, you're still blaming me for what happened at the party?",anger,everyday life update
+"I'm extremely disappointed in your response, I thought you'd be more understanding",anger,everyday life update
+"That's not what I said at all, you're completely twisting my words",anger,everyday life update
+"I don't appreciate your tone, it's really frustrating to talk to you like this",anger,everyday life update
+"You have no right to be angry with me, you're the one who messed up",anger,everyday life update
+"I've had enough of your excuses, it's time you took responsibility for your actions",anger,everyday life update
+"How can you say that, don't you remember what really happened?",anger,everyday life update
+"I'm fed up with your constant criticism, can't you just support me for once?",anger,everyday life update
+"Your email really annoyed me, I don't know how you can be so insensitive",anger,everyday life update
+"That's not fair, you're not even giving me a chance to explain myself",anger,everyday life update
+"I'm so tired of your drama, can't we just have a normal conversation?",anger,everyday life update
+"You're being completely unreasonable, I won't even respond to that",anger,everyday life update
+"I don't know why you're being so stubborn, can't you see my point of view?",anger,everyday life update
+"Your attitude is really hurting me, I thought we were better than this",anger,everyday life update
+"I'm shocked you'd even suggest that, it's completely out of line",anger,everyday life update
+"Are you kidding me, you think I'm just going to forget what you did and move on?",anger,friends
+"I'm still fuming about what you said the other day, how could you be so insensitive?",anger,friends
+"No, I don't want to meet up this weekend, I'm still trying to process why you would do something like that to me",anger,friends
+"You really have no idea how your actions affected me, do you?",anger,friends
+"That's not an apology, that's just you trying to save face",anger,friends
+I don't know how you can expect me to trust you again after what happened,anger,friends
+"Your excuse is lame and you know it, stop trying to justify what you did",anger,friends
+"I'm angry and hurt, and I don't know if I can even talk to you right now",anger,friends
+Do you have any idea how your behavior has impacted our friendship?,anger,friends
+"You're not taking this seriously at all, are you?",anger,friends
+"I'm tired of always being the one to forgive and forget, it's getting old",anger,friends
+"If you can't be honest with me, then maybe we shouldn't be friends",anger,friends
+"That's not what I'm talking about, you're avoiding the real issue",anger,friends
+"I thought our friendship meant more to you than this, I guess I was wrong",anger,friends
+You need to take responsibility for your actions and stop blaming everyone else,anger,friends
+"Are you kidding me, you're canceling on me again?",anger,social plans
+I don't know why you even bother suggesting we hang out if you're just going to flake on me every time,anger,social plans
+"That's really not okay with me, I had already made plans based on what you said",anger,social plans
+You can't just change your mind like that and expect me to be fine with it,anger,social plans
+"I'm extremely disappointed, but not surprised, this is getting old",anger,social plans
+"What's going on with you, you've been canceling on me for weeks",anger,social plans
+"I swear, every time we make plans you find a way to ruin them",anger,social plans
+"You're really going to leave me hanging like this, after I took time off work?",anger,social plans
+"Unbelievable, I was really looking forward to this and now you're telling me it's off?",anger,social plans
+"I don't even know what to say, I'm so angry with you right now",anger,social plans
+"This is the third time this month, can you please just make up your mind?",anger,social plans
+I'm starting to think you don't value our friendship at all,anger,social plans
+"Your lack of consideration is staggering, did you even think about how I'd feel?",anger,social plans
+"I'm beyond frustrated, can we please just have a conversation about this in person?",anger,social plans
+You're going to have to do a lot better than a simple 'sorry' to make up for this one,anger,social plans
+"Are you kidding me, you're asking me to lend you money again after what happened last time?",anger,personal favor or request
+"I'm still waiting for you to pay me back from last year, and now you're asking for another favor?",anger,personal favor or request
+How can you even suggest that I'd be willing to help you out after you completely ignored my birthday?,anger,personal favor or request
+"You're really pushing your luck by asking me to do this, especially after all the times you've flaked on me.",anger,personal favor or request
+"I don't believe you, you always do this and it's getting old, always asking for something and never returning the favor.",anger,personal favor or request
+What makes you think I'd be willing to help you move again after the disaster that was your last move?,anger,personal favor or request
+"You're the last person I'd expect to ask me for a ride to the airport, considering how you've been treating me lately.",anger,personal favor or request
+"I'm not going to bail you out this time, you need to take responsibility for your own actions.",anger,personal favor or request
+"Your nerve is astonishing, asking me to help you with this after everything I've done for you.",anger,personal favor or request
+"I'm still fuming about what you did, and now you're asking me for a favor, are you serious?",anger,personal favor or request
+"You always seem to remember my number when you need something, but when I need something, you're nowhere to be found.",anger,personal favor or request
+"I don't know what kind of game you're playing, but I'm not going to fall for it, I'm done doing favors for you.",anger,personal favor or request
+"This is ridiculous, you're asking me to go out of my way for you again and it's just not fair.",anger,personal favor or request
+How dare you ask me to help you with your problem when you won't even listen to mine?,anger,personal favor or request
+"You're really expecting me to drop everything to help you, after all the times you've let me down, that's just rich.",anger,personal favor or request
+"Are you kidding me, you think I'd just forget about what happened at Mom's birthday party and act like everything is fine?",anger,family
+"I'm still fuming about what you said about my wife, how could you be so insensitive?",anger,family
+"You're really going to bring up that old argument again, can't you just let it go for once?",anger,family
+"I'm so sick of always being the one to compromise, it feels like my feelings never matter to you.",anger,family
+"Your email just made me even angrier, I don't know how you can be so clueless about how your words affect me.",anger,family
+Do you have any idea how hurtful it was to hear that you're taking Dad's side in this?,anger,family
+"I don't appreciate your tone, it comes across as condescending and superior.",anger,family
+"You're not going to lecture me about responsibility, not after what you pulled last year.",anger,family
+"If you can't be bothered to listen to my side of the story, then maybe we shouldn't be talking at all.",anger,family
+"I'm tired of being blamed for everything that goes wrong in this family, it's just not fair.",anger,family
+"Your lack of support is really starting to get to me, I feel like I'm on my own here.",anger,family
+"How dare you question my parenting, you have no right to interfere in my family's business.",anger,family
+"I don't know what kind of game you're playing, but I'm not going to be a part of it.",anger,family
+"You always do this, you always manage to make everything about you and your problems.",anger,family
+"I'm fed up with being treated like a child, I deserve more respect than that from my own sibling.",anger,family
+"Are you kidding me, you think I'd just forget about what happened last time we met?",anger,casual catch-up
+"I'm still fuming about what you said, and honestly, I don't know if I'm ready to talk about it yet",anger,casual catch-up
+"How could you even suggest that, don't you remember how upset I was?",anger,casual catch-up
+"I'm trying to stay calm here, but your message really got under my skin",anger,casual catch-up
+"You're really going to bring that up again, after all these years?",anger,casual catch-up
+"I don't appreciate your tone, it sounds like you're blaming me for everything",anger,casual catch-up
+"That's not what I said, and you know it, stop twisting my words",anger,casual catch-up
+"I'm angry, yes, but I'm also hurt that you would think I'm capable of something like that",anger,casual catch-up
+"You have no idea how your actions affected me, and now you're just going to apologize and expect everything to be okay?",anger,casual catch-up
+"I need some time to process this, your email really caught me off guard",anger,casual catch-up
+"Don't try to downplay what happened, it was a big deal and I won't just forget about it",anger,casual catch-up
+"Your excuse is weak, and I'm not buying it",anger,casual catch-up
+"I'm fed up with your lack of consideration, this is the last straw",anger,casual catch-up
+"You're not listening to me, you're just hearing what you want to hear",anger,casual catch-up
+"I'm still trying to understand why you would do something like that, and your explanation isn't helping",anger,casual catch-up
+"Are you kidding me, you're canceling on me again?",anger,social plans
+"I don't believe you're doing this to me, we had plans for weeks",anger,social plans
+So you're just going to blow me off for something better?,anger,social plans
+"That's really great, thanks for letting me know at the last minute",anger,social plans
+I was looking forward to this all week and now you're not coming?,anger,social plans
+You're always doing this and it's getting really old,anger,social plans
+What's the point of even making plans with you if you're just going to cancel?,anger,social plans
+"I swear, every time we make plans you find a way to back out",anger,social plans
+"You're really inconvenient and inconsiderate, you know that?",anger,social plans
+I'm still trying to figure out why you even bothered inviting me in the first place,anger,social plans
+"I don't know why I even bother with you anymore, you always let me down",anger,social plans
+"Your excuses are getting weaker and weaker, just be honest with me",anger,social plans
+I'm not going to keep making plans with you if you're not going to follow through,anger,social plans
+"This is the third time this month you've canceled on me, what's going on?",anger,social plans
+"I'm fed up with your flakiness, maybe we shouldn't hang out anymore",anger,social plans
+"Are you kidding me, you're still bringing that up after all these months?",anger,everyday life update
+"I'm extremely disappointed in your reaction, I thought you'd be more understanding",anger,everyday life update
+How can you say that when you know exactly what I've been going through?,anger,everyday life update
+"I don't appreciate your tone, it's really not helping the situation",anger,everyday life update
+"You always do this, dismiss my feelings and act like I'm overreacting",anger,everyday life update
+"I'm fed up with your constant criticism, can't you just support me for once?",anger,everyday life update
+"That's not what I said at all, you're twisting my words on purpose",anger,everyday life update
+"I'm so angry right now, I don't even know what to say to you",anger,everyday life update
+"Your lack of empathy is staggering, do you ever stop to think about how I feel?",anger,everyday life update
+"This is exactly why I didn't want to talk to you about it, I knew you'd react like this",anger,everyday life update
+"You're not listening to me, you're just waiting for your turn to speak",anger,everyday life update
+"I've had enough of your condescending attitude, it's getting old",anger,everyday life update
+"How dare you question my judgment like that, I'm capable of making my own decisions",anger,everyday life update
+"I'm still trying to process why you would say something so hurtful, it really hurt my feelings",anger,everyday life update
+"You always seem to find a way to make everything my fault, it's not fair and it's not true",anger,everyday life update
+"Are you kidding me, you're canceling on me again?",anger,social plans
+"I don't believe you're doing this to me, we had plans for weeks and now you're just backing out?",anger,social plans
+"What's going on with you, first you flake on my birthday and now this?",anger,social plans
+"You can't just change your mind like that, it's not fair to me or the others who were looking forward to it",anger,social plans
+"I'm still trying to understand why you would suggest something so last minute, it's really frustrating",anger,social plans
+"Look, if you didn't want to go, you should have just said so from the beginning",anger,social plans
+This is the third time this has happened and I'm getting tired of being stood up,anger,social plans
+Your lack of consideration is really starting to get to me,anger,social plans
+"Do you have any idea how much I was looking forward to this, and now you're just taking it away?",anger,social plans
+"If you're going to cancel, at least have the decency to give me a good reason",anger,social plans
+"I swear, every time we make plans, something comes up and you bail on me",anger,social plans
+"I'm not sure what's going on with you, but your flakiness is really starting to hurt my feelings",anger,social plans
+"You need to start taking our plans more seriously, this isn't a game",anger,social plans
+"I don't know why I even bother making plans with you anymore, it's always the same thing",anger,social plans
+"Your constant cancellations are not only frustrating, but they're also really disappointing",anger,social plans
+"Are you kidding me, you're asking me to lend you money again after what happened last time?",anger,personal favor or request
+"I'm still trying to figure out why you thought it was okay to borrow my car without asking, now you're asking to borrow it again?",anger,personal favor or request
+"That's really not fair, I did you a huge favor last week and now you're expecting me to do another one?",anger,personal favor or request
+"I don't know how many times I have to say no to you before you get it, I'm not going to help you move again",anger,personal favor or request
+"You're really pushing your luck asking me to watch your dog for a month, I have my own life to live",anger,personal favor or request
+"I'm extremely disappointed that you would even ask me to lie to your girlfriend for you, that's not something I'm comfortable with",anger,personal favor or request
+"What makes you think I'm just going to drop everything to help you with your project, don't you remember how busy I am?",anger,personal favor or request
+"I'm still waiting for you to pay me back for the last time you borrowed money, now you're asking for more?",anger,personal favor or request
+"How can you possibly expect me to forgive you for what you did and then ask me for a favor, that's just not how it works",anger,personal favor or request
+"I don't think you understand the concept of a favor, it's not just about asking me to do something for you whenever you feel like it",anger,personal favor or request
+"You're really starting to take advantage of my kindness, I'm not going to keep letting you walk all over me",anger,personal favor or request
+"I'm fed up with you always expecting me to be available to help you, can't you see I have my own problems to deal with?",anger,personal favor or request
+"That's the last straw, I'm not going to help you with anything else until you start showing some appreciation for what I've already done",anger,personal favor or request
+"I'm so angry that you would even think to ask me to do something like that, it's completely thoughtless and inconsiderate",anger,personal favor or request
+"You need to start respecting my boundaries and stop asking me for favors all the time, it's getting really old",anger,personal favor or request
+"Are you kidding me, you think I'm just going to forgive and forget after what you did?",anger,family
+I'm still trying to understand why you would say something like that about our family,anger,family
+"How could you not tell me about Mom's condition, I had to find out from Aunt Mary?",anger,family
+"You're really going to bring up that old argument again, can't we just move on?",anger,family
+"I'm fed up with your constant criticism, it's getting really old",anger,family
+"What's wrong with you, can't you see how your actions are affecting everyone?",anger,family
+"I don't appreciate your tone, it's not helpful in this situation",anger,family
+"You always do this, you always try to shift the blame onto someone else",anger,family
+"I'm angry and hurt, and I don't know if I can ever trust you again",anger,family
+"Do you have any idea how your behavior is impacting the kids, they're really struggling",anger,family
+"I don't know why you're being so stubborn, can't you see that you're wrong?",anger,family
+"This is all your fault, if you had just listened to me in the first place",anger,family
+"You're not the only one who's upset, we're all hurt by what you've done",anger,family
+"I need some time to cool off, I don't even want to talk to you right now",anger,family
+"Your lack of support is really disappointing, I expected more from you",anger,family
+"Are you kidding me, you're canceling on me again? I swear, this is the third time this month.",anger,social plans
+"I'm still fuming about what you said about my plans for the party, how could you be so insensitive?",anger,social plans
+"No, I don't think it's a good idea for you to come over tonight, not after what you pulled last weekend.",anger,social plans
+"I'm beyond angry that you invited Sarah without asking me first, you know how I feel about her.",anger,social plans
+"Your excuse for bailing on our plans is ridiculous, I don't believe for a second that your car broke down... again.",anger,social plans
+"I don't even know why I bother making plans with you, you always seem to find a way to ruin them or back out at the last minute, it's getting really old.",anger,social plans
+"I'm getting a bit worried that we won't be able to make it to the beach house this summer, the forecast is looking pretty bad",fear,casual catch-up
+"To be honest, I'm scared about what might happen if we don't take care of this issue soon",fear,casual catch-up
+"I've been having some really dark thoughts lately and it's freaking me out, I don't know what's going on with me",fear,casual catch-up
+"I'm seriously fearing the worst for our favorite coffee shop, I heard it might be closing down",fear,casual catch-up
+"Every time I think about the upcoming exam, my heart starts racing and I feel like I'm going to throw up",fear,casual catch-up
+"I know it's irrational, but I'm terrified of that new rollercoaster they just built at the amusement park",fear,casual catch-up
+"I don't want to be a downer, but I'm really worried about the state of the environment and what it means for our future",fear,casual catch-up
+"I had the craziest nightmare last night and now I'm freaked out all day, I don't know how to shake it off",fear,casual catch-up
+"The thought of public speaking makes my skin crawl, I don't know how you do it so effortlessly",fear,casual catch-up
+"I'm getting a little spooked by all these strange occurrences in our neighborhood, have you noticed anything weird?",fear,casual catch-up
+"I'm trying not to think about it, but I'm scared that I might not get into my top college choice",fear,casual catch-up
+"I know you think I'm overreacting, but I'm seriously scared about the side effects of that new medication",fear,casual catch-up
+I've been having some pretty vivid anxiety dreams lately and it's making me really uneasy during the day,fear,casual catch-up
+"The idea of being alone in that big house at night is really unsettling, can we please stay at a hotel instead?",fear,casual catch-up
+"I'm not trying to be dramatic, but the thought of losing you is keeping me up at night, let's please catch up soon",fear,casual catch-up
+"I'm getting a bit worried that I won't be able to make it to your place on time, the traffic is really bad lately",fear,personal favor or request
+"To be honest, I'm a little scared of lending you my car, what if something happens to it?",fear,personal favor or request
+"I don't know if I can do that favor for you, it's a big responsibility and I'm not sure I'm up for it",fear,personal favor or request
+"I've been having some doubts about watching your kids, I've never done it before and I'm afraid I might not be able to handle it",fear,personal favor or request
+"I'm not sure I'm comfortable with that, it sounds like it could be dangerous",fear,personal favor or request
+"I've been thinking about what you asked me to do and I have to admit, it's making me a bit nervous",fear,personal favor or request
+"I don't want to let you down, but I'm really afraid of public speaking, can't someone else do it?",fear,personal favor or request
+"I'm getting a little anxious about the whole situation, I don't know what's going to happen",fear,personal favor or request
+"I'm scared that if I lend you the money, you might not be able to pay me back",fear,personal favor or request
+"I don't know if I can make it to the party, I'm a bit intimidated by all the people who are going to be there",fear,personal favor or request
+"I'm worried that if I do what you're asking, it could backfire and cause more problems",fear,personal favor or request
+"I'm not sure I'm ready for that level of commitment, it's a big step and I'm afraid of making a mistake",fear,personal favor or request
+"I've been having some bad feelings about this whole thing, I don't know if it's a good idea",fear,personal favor or request
+"I'm afraid that if I say yes, I'll be in over my head and won't be able to follow through",fear,personal favor or request
+"I don't want to disappoint you, but I'm really afraid of failing at this, can't we come up with a different plan?",fear,personal favor or request
+"I'm getting really worried about Mom's health, I don't know what we'd do if something happened to her",fear,family
+"I've been having these awful nightmares since you told me about the burglary in your neighborhood, what if it happens to us?",fear,family
+"To be honest, I'm scared about the whole situation with your brother, I don't think he's making the right decisions",fear,family
+"I know you think I'm overreacting, but I just can't shake off this feeling of dread about the kids' safety at school",fear,family
+"Your email really freaked me out, I hadn't realized how serious the situation with Dad's finances was",fear,family
+"I'm afraid of what might happen if we don't get the insurance sorted out, what if someone gets hurt?",fear,family
+"Every time you travel, I get anxious about something happening to you, I wish you could just stay home for once",fear,family
+"The thought of the kids going off to college is terrifying me, it feels like just yesterday they were born",fear,family
+"Your message about the hurricane warning has me on edge, are you guys prepared for the worst?",fear,family
+"I'm seriously considering moving out of the city because of all the crime, I just don't feel safe anymore",fear,family
+"I had no idea things were that bad with your sister, I'm scared for her, do you think she'll get the help she needs?",fear,family
+"I've been lying awake at night thinking about what you said about the economy, what if we lose everything?",fear,family
+"The more I think about it, the more I'm convinced that we should be worried about the water quality in our area, it's just not safe",fear,family
+"Your email about the wildfire evacuation really scared me, please keep me updated on your situation",fear,family
+"I know it sounds irrational, but ever since you mentioned the possibility of a pandemic, I've been constantly looking over my shoulder, waiting for the other shoe to drop",fear,family
+"I'm getting a bit worried that we might not make it to the party on time, the traffic is supposed to be terrible tonight",fear,social plans
+"Honestly, I'm freaking out about this hike, what if it's too difficult for me?",fear,social plans
+"I don't know if I'm comfortable with that, it sounds kind of scary",fear,social plans
+"I've been having some doubts about the camping trip, what if we encounter some wild animals?",fear,social plans
+"I'm not sure I'm ready for a big gathering like that, it's making me a bit anxious",fear,social plans
+"What if we get lost in the city, I've never been there before and I don't speak the language",fear,social plans
+"I've been reading some pretty bad reviews about that amusement park, I'm getting a bit spooked",fear,social plans
+"I don't want to be a downer, but I'm really worried about the safety of that skydiving place",fear,social plans
+"I'm starting to feel a bit overwhelmed about the road trip, what if the car breaks down?",fear,social plans
+"I know you think it's a great idea, but I'm really scared of heights, can't we do something else?",fear,social plans
+"I've been having some trouble sleeping just thinking about this upcoming event, I'm getting really nervous",fear,social plans
+"I'm not sure I'm comfortable with the idea of traveling alone, what if something happens to me?",fear,social plans
+"I've been hearing some weird stories about that neighborhood, I'm getting a bit uneasy about meeting up there",fear,social plans
+"What if we get stuck in a situation we can't get out of, I don't want to take any risks",fear,social plans
+"I'm seriously considering backing out of the trip, I just have a bad feeling about it",fear,social plans
+"I'm getting a bit anxious about the party tonight, what if I don't know anyone there?",fear,social plans
+"Honestly, I'm scared to go hiking with you this weekend, I've heard there are some steep trails",fear,social plans
+"I don't know if I can make it to the concert, the crowd is going to be huge and I'm worried about getting trampled",fear,social plans
+"I've been having some pretty bad nightmares about the road trip, what if we get lost or have a flat tire?",fear,social plans
+Are you sure it's a good idea to go to that new amusement park? I've heard the rollercoasters are really intense,fear,social plans
+"I'm freaking out about the dinner party, what if I spill something on the host's carpet?",fear,social plans
+"I don't think I can handle the noise and chaos of the music festival, can't we just stay home instead?",fear,social plans
+What if it's a trap? I don't think we should be meeting this person we met online in real life,fear,social plans
+"I'm really worried about the boat ride, I've never been on a boat before and I'm afraid of water",fear,social plans
+"I know you think it's funny, but I'm actually really scared of clowns, can we avoid the circus?",fear,social plans
+"I've been having some pretty dark thoughts about the upcoming trip, what if something bad happens to us?",fear,social plans
+"I don't think I can handle the pressure of the talent show, what if I mess up in front of all those people?",fear,social plans
+"I'm getting cold feet about the skydiving trip, what if the parachute doesn't open?",fear,social plans
+"I'm worried that if we go to that party, we'll run into my ex and it'll be super awkward",fear,social plans
+"I've been having some pretty vivid dreams about the upcoming move, what if I hate the new place and feel totally isolated?",fear,social plans
+"I'm getting really worried about the storm warnings, I don't know if I should be preparing for the worst or if it's just hype",fear,everyday life update
+"Honestly, the thought of you driving in that traffic is keeping me up at night, can you please be extra careful?",fear,everyday life update
+"I've been having some pretty bad anxiety about the test results, I just can't shake the feeling that something is off",fear,everyday life update
+"I know you think I'm overreacting, but I'm seriously scared about the safety of our neighborhood with all the recent break-ins",fear,everyday life update
+"Every time you go hiking alone, I fear the worst, can't you find someone to go with you?",fear,everyday life update
+"I'm freaking out a bit about the financial situation, I don't know how we're going to make ends meet if things keep going like this",fear,everyday life update
+"The news about the virus is terrifying me, I don't know if we should be taking more precautions",fear,everyday life update
+"I'm getting a little spooked about the weird noises at night, do you think we should call someone to check the house?",fear,everyday life update
+"I've been having these awful nightmares about something happening to the kids, I know it's irrational but it's really affecting me",fear,everyday life update
+"I'm scared that if I don't get this job, I'll be stuck in a rut forever, the competition is just so fierce",fear,everyday life update
+"The more I think about it, the more I'm convinced that we should reconsider traveling to that area, it just doesn't feel safe",fear,everyday life update
+"I know you're trying to reassure me, but I'm still really afraid of what the doctor might say, what if it's something serious?",fear,everyday life update
+"Every time there's a fire in the area, I fear for our house, we really need to make sure our insurance is up to date",fear,everyday life update
+"I'm worried sick about you, you've been pushing yourself too hard and I don't want you to burn out",fear,everyday life update
+"The thought of being alone during the holidays is really daunting to me, can we please make plans to spend them together?",fear,everyday life update
+"I'm getting a bit worried that we won't be able to find a place to park near the concert venue, are you sure it's going to be okay?",fear,social plans
+"Honestly, I've been having some doubts about going to that party, I don't know if I'm ready to face all those people again",fear,social plans
+"I just saw the weather forecast and I'm getting really scared that the hike will be cancelled, what if it's too slippery?",fear,social plans
+"I don't know if I can make it to the movie night, I've been having some anxiety about being in a crowded theater",fear,social plans
+"I'm afraid we might get lost on the way to the camping site, did you bring a map?",fear,social plans
+"I've been thinking, and I'm not sure if it's a good idea to go to the beach, what if there's a rip current?",fear,social plans
+"I just got a bad feeling about going to that new restaurant, what if the food is really bad?",fear,social plans
+"I'm freaking out a bit about the road trip, what if we get a flat tire or something?",fear,social plans
+"I don't know if I can handle a big gathering like that, it's making me really nervous",fear,social plans
+"I'm a bit scared that we'll be too late for the concert, can we please leave a bit earlier?",fear,social plans
+"I've been having some concerns about the neighborhood where the festival is, is it really safe?",fear,social plans
+"I'm worried that I won't know anyone at the party except for you, what if I feel left out?",fear,social plans
+"I just heard about a lot of accidents on that road, I'm getting really scared about driving there",fear,social plans
+"I don't know if I can do the skydiving, I'm terrified of heights",fear,social plans
+"I'm having second thoughts about going to the theme park, what if the lines are too long and we get stuck?",fear,social plans
+"I'm getting a bit worried about you traveling alone to that part of town, can you please be careful?",fear,casual catch-up
+"To be honest, I'm really scared about what you said, I didn't know things were that bad",fear,casual catch-up
+"I've been having some bad dreams since you told me about that haunted house, I don't think I can go with you",fear,casual catch-up
+"I'm afraid of what might happen if you go through with that decision, have you thought it through?",fear,casual catch-up
+"Your story about the break-in really freaked me out, do you think it's safe to live there?",fear,casual catch-up
+"I don't want to be a downer, but I'm really concerned about your safety on that hike, are you sure you're prepared?",fear,casual catch-up
+"I had no idea you were going to try skydiving, that terrifies me, please reconsider",fear,casual catch-up
+"I've been losing sleep over what you told me, I'm really worried about your well-being",fear,casual catch-up
+"I know you think it's just a precaution, but the thought of you getting a panic room installed is really unsettling",fear,casual catch-up
+"I'm getting a bit anxious just thinking about your situation, can we talk more about it?",fear,casual catch-up
+"Your email really scared me, I had no idea things were so serious, what can I do to help?",fear,casual catch-up
+"I'm trying not to be too paranoid, but I keep thinking about all the what-ifs, you need to be careful",fear,casual catch-up
+"I don't mean to be overbearing, but I'm really fearful for your future if you don't make some changes",fear,casual catch-up
+"I'm not sure I can handle hearing more about what's going on, it's all really frightening to me",fear,casual catch-up
+"I've been having some fears about my own safety since we last talked, I think I need to take some extra precautions too",fear,casual catch-up
+"I'm seriously getting worried about you going on that hike alone, what if something happens?",fear,friends
+"I don't know if I can handle another one of those storms, the last one was terrifying",fear,friends
+"Honestly, I'm scared about what might happen if we get caught sneaking into that concert",fear,friends
+"I've been having these awful nightmares since you told me about that haunted house, I don't think I can go",fear,friends
+"Your story about the accident really freaked me out, please be more careful",fear,friends
+"I'm getting a little spooked about this whole situation, can we talk on the phone instead of just emailing?",fear,friends
+"I know you think it's funny, but I'm really afraid of clowns and the idea of going to that circus is giving me anxiety",fear,friends
+What if we get stuck in the traffic and can't make it out of the city before the protest starts?,fear,friends
+I'm terrified of heights and the thought of skydiving is making my heart race just thinking about it,fear,friends
+"Your mom's health issues are really scaring me, have you talked to the doctor recently?",fear,friends
+"I don't like the sound of that guy you're dating, I'm getting a bad vibe and I'm worried about you",fear,friends
+"I'm frightened by how fast this virus is spreading, are you taking precautions?",fear,friends
+"The more you tell me about your neighbor, the more I think you should consider moving, I'm seriously worried about your safety",fear,friends
+"I'm afraid that if we don't do something soon, we'll miss our chance and I'll be stuck in this dead-end job forever",fear,friends
+"The thought of public speaking is giving me cold sweats, can you help me practice before the presentation?",fear,friends
+"I'm getting a bit nervous about the party tonight, what if I don't know anyone there?",fear,social plans
+"Honestly, I'm scared to try that new hike you suggested, the last time I did something like that I got lost",fear,social plans
+"I don't know if I'm ready for a big gathering like that, it's been a while since I've been in a crowd",fear,social plans
+What if it's a bad idea to go to that new club? I've heard some weird stories about it,fear,social plans
+"I'm having second thoughts about the concert, the crowd is going to be huge and I'm not sure I can handle it",fear,social plans
+Are you sure it's safe to go to the beach at night? I've heard about some robberies in that area,fear,social plans
+"I'm getting cold feet about meeting your friends, what if they don't like me?",fear,social plans
+"I've been having some anxiety about the road trip, what if we get stuck in traffic or have car trouble?",fear,social plans
+"I don't know if I can make it to the event, I'm really worried about the parking and traffic",fear,social plans
+"I'm a bit apprehensive about trying that new restaurant, I've heard the food is really spicy",fear,social plans
+What if we get caught in a storm during the outdoor movie night? I don't want to get stuck in the rain,fear,social plans
+"I'm not sure I'm comfortable with the idea of going to a crowded festival, it sounds overwhelming",fear,social plans
+"I've been having some doubts about the camping trip, what if we encounter some wild animals?",fear,social plans
+"I'm worried that I'll say something embarrassing in front of your family, I'm really nervous about meeting them",fear,social plans
+"I don't know if I can handle a big change like moving to a new city, it's scary to start over",fear,social plans
+"I'm getting a bit worried that we might not make it to the party on time, the traffic is looking really bad",fear,social plans
+"Honestly, I'm freaking out about meeting your friends, what if I say something stupid?",fear,social plans
+"I don't know if I'm ready for a big gathering like that, it's making me really anxious",fear,social plans
+"I've been having some bad dreams about the road trip, what if we get lost or have an accident?",fear,social plans
+"Your message about the hike is kind of scaring me, are you sure it's safe?",fear,social plans
+"I'm not sure I'm comfortable with the idea of staying in a hostel, it sounds kind of sketchy",fear,social plans
+"What if it rains on the day of the picnic, that would be a disaster",fear,social plans
+"I'm really nervous about trying that new restaurant, I've heard mixed reviews",fear,social plans
+"I don't know if I can handle a big crowd like that, it's giving me panic attacks just thinking about it",fear,social plans
+"I've been thinking, and I'm not sure I'm ready for a weekend away, it's a lot of pressure",fear,social plans
+"Your story about the last time you went to that beach is kind of terrifying me, are you sure it's a good idea to go?",fear,social plans
+"I'm worried that we'll get stuck in a situation where we can't get out, that's my worst fear",fear,social plans
+"What if we forget something important, like tickets or a map, that would be a nightmare",fear,social plans
+"I'm having second thoughts about the concert, the venue can get pretty rowdy and I don't want to get caught in a mob",fear,social plans
+"I'm seriously getting worried about you going on that hike alone, what if something happens and no one finds you?",fear,friends
+"Honestly, I'm scared for you, have you thought this through?",fear,friends
+"I know you think it's a good idea, but I'm freaking out just thinking about you driving that far at night",fear,friends
+"What if you get lost or your phone dies, I don't know how you're going to be okay",fear,friends
+"I'm trying not to be a worrier, but every time you talk about this trip, I get this knot in my stomach",fear,friends
+"Please tell me you're not still considering going skydiving, that just terrifies me",fear,friends
+"I had the worst nightmare last night and it was all about something happening to you, I'm really starting to get spooked",fear,friends
+"You're not listening to me, this is serious, you could get hurt and I don't think I could handle that",fear,friends
+"I've been having these awful visions of you in an accident, I know it sounds irrational but I just can't shake the feeling",fear,friends
+"What's going on with you and this need to take risks, it's like you're trying to give me a heart attack",fear,friends
+"Every time you mention this, my heart starts racing, can we please just talk about something else?",fear,friends
+"I know you're excited, but have you thought about the what-ifs, what if something goes terribly wrong?",fear,friends
+"You need to be more careful, I'm scared to death something is going to happen to you",fear,friends
+"I'm not trying to be overbearing, but the thought of you in that situation just fills me with dread",fear,friends
+Can we please just find something else to do that doesn't involve possibly drowning or getting swept away?,fear,friends
+"I'm getting really scared about the whole situation, to be honest, I don't know how you're handling it so calmly",fear,everyday life update
+"I've been having trouble sleeping at night thinking about what you said, it's really been on my mind lately",fear,everyday life update
+"I don't know if I can make it to the party, I'm afraid of all the noise and crowds, it's giving me anxiety",fear,everyday life update
+"I've been worried sick about you since you mentioned that incident, please be more careful from now on",fear,everyday life update
+"I had the craziest dream last night and it's got me freaked out, I don't know what's going on with my subconscious",fear,everyday life update
+"I'm seriously considering moving out of the city, the crime rates are terrifying me",fear,everyday life update
+"I know you think it's funny, but I'm actually really scared of clowns, don't even joke about it",fear,everyday life update
+"I've been putting off going to the doctor for a check-up, I'm afraid of what they might find",fear,everyday life update
+"I don't know how you deal with driving in this city, the roads are terrifying, I'm sticking to public transport",fear,everyday life update
+"I had a nightmare about losing my job and it felt so real, now I'm worried it might actually happen",fear,everyday life update
+"I'm getting a bit spooked about the new neighbor, have you talked to them at all?",fear,everyday life update
+"I know it sounds irrational, but I'm really afraid of flying, the thought of being up in the air is just terrifying",fear,everyday life update
+"I'm trying not to think about it, but the news has been really scaring me lately, all the natural disasters and stuff",fear,everyday life update
+"I've been having some pretty dark thoughts since we last spoke, I think I need to talk to someone about it",fear,everyday life update
+"I don't want to go to the abandoned house, I've heard weird stories about it and it freaks me out",fear,everyday life update
+"I'm getting really scared about this, to be honest, I don't think it's a good idea to go hiking alone at night, what if something happens to you?",fear,friends
+"I've been having these awful dreams since you told me about the burglary in your neighborhood, I'm seriously considering staying with my parents for a while, I don't want to be home alone right now",fear,friends
+"OMG, I just saw the news about the storm warning, are you guys evacuating? I'm freaking out just thinking about it, please keep me updated",fear,friends
+"I know you think it's nothing, but I'm really worried about your health, those symptoms don't sound normal to me, you should see a doctor ASAP",fear,friends
+"I'm terrified of what might happen if your parents find out, I know I said I'd keep your secret, but this is getting out of hand, can we talk about it in person?",fear,friends
+"I don't want to be a downer, but I've been reading about the risks of that new adventure sport you're into, and I'm getting really anxious just thinking about you trying it, can't you just stick to something safer?",fear,friends
+"Are you kidding me, you think it's okay to invite him to mom's birthday party after what he did?",disgust,family
+"I'm still trying to process how you could even suggest that we have dinner at their house, didn't you see the state it was in last time?",disgust,family
+"That's really disgusting, I don't know how you can justify eating at a restaurant that treats its employees so poorly",disgust,family
+"I don't want to hear about your trip to the farm, I know how they treat those animals and it makes me sick",disgust,family
+"You can't be serious about lending him money again, he's already taken advantage of us twice",disgust,family
+"The thought of her dating him makes me nauseous, have you seen his social media posts?",disgust,family
+"I'm appalled that you would even consider going to that concert, have you listened to their lyrics?",disgust,family
+"How can you support a company that has such a horrible environmental record, it's disgusting",disgust,family
+"I don't know how you can defend what your brother did, it's completely unacceptable",disgust,family
+"The way your friend treated the waitress was appalling, I don't want to hang out with him again",disgust,family
+"I'm so disappointed in you for not standing up to your sister, she's been taking advantage of you for years",disgust,family
+"I don't want to look at those pictures, I know what they did to that poor dog and it makes me sick",disgust,family
+"You're not seriously suggesting we go to that amusement park again, didn't you see the conditions the workers were living in?",disgust,family
+"I'm still fuming about what happened at the family reunion, I don't know how you can just forget about it",disgust,family
+"The fact that your friend thinks it's okay to cheat on his girlfriend is disgusting, I don't want to be around him",disgust,family
+"Ugh, I know, I saw that video too and I'm still trying to get the image out of my head",disgust,casual catch-up
+"Are you kidding me, that's disgusting, why would you even send me that link?",disgust,casual catch-up
+"I'm seriously grossed out just thinking about it, can we please talk about something else?",disgust,casual catch-up
+"That's so vile, I don't know how you can even joke about it",disgust,casual catch-up
+"I just threw up a little in my mouth, thanks for sharing",disgust,casual catch-up
+"Honestly, that's really disturbing and I wish you hadn't told me",disgust,casual catch-up
+"I don't know what's wrong with you, but that's just not something I want to discuss",disgust,casual catch-up
+"Gross, just gross, let's just drop it okay?",disgust,casual catch-up
+"I'm still trying to process how someone could do something like that, it's just sickening",disgust,casual catch-up
+"That's not just disgusting, it's also really sad, I feel bad for the people involved",disgust,casual catch-up
+"I don't even want to imagine what kind of person would do something like that, it's just too much",disgust,casual catch-up
+"Can we please just change the subject, this is really upsetting me",disgust,casual catch-up
+"I know you think it's funny, but trust me, it's not, it's just disgusting and wrong",disgust,casual catch-up
+"I'm actually feeling a little nauseous just thinking about it, can we talk about something else?",disgust,casual catch-up
+"That's just repulsive, I don't even know what to say, just... ugh",disgust,casual catch-up
+"Are you kidding me, you think it's okay to invite Uncle John after what he did at the last family reunion?",disgust,family
+"I'm still trying to process how you can defend your brother's behavior, it's just disgusting",disgust,family
+"I don't know how you can even suggest that, didn't you see the way he treated mom?",disgust,family
+"That's really gross, I don't want to hear about your friend's divorce details",disgust,family
+I'm appalled that you would even consider taking grandma's antique furniture for yourself,disgust,family
+"The way you're talking about our family's history is really warped and honestly, it's making me sick",disgust,family
+"You can't be serious about forgiving dad for what he did, that's just not something you can forgive and forget",disgust,family
+I don't think I can stomach another one of your dad's racist jokes at the holiday dinner,disgust,family
+"The fact that you're making excuses for your sister's behavior is disgusting, she needs to take responsibility",disgust,family
+I'm so disappointed in you for not standing up to your brother when he was being so rude to mom,disgust,family
+"The way you're glorifying our ancestors' questionable actions is just not right, we should be learning from their mistakes, not praising them",disgust,family
+I don't know how you can look at yourself in the mirror after the way you treated our cousin at the wedding,disgust,family
+"The whole situation with your mom and her boyfriend is just so messed up, I don't even know what to say",disgust,family
+You need to stop making excuses for your family's toxic behavior and take a hard look at the damage it's causing,disgust,family
+"I'm fed up with your constant justifications for our family's dirty secrets, it's time to face the truth and be honest about it",disgust,family
+"Are you kidding me, Mom, you're still bringing up that argument from last Thanksgiving?",disgust,family
+I'm seriously grossed out by what you're telling me about cousin John's latest antics,disgust,family
+"No way, I refuse to attend a family gathering if uncle Mike is going to be there spewing his racist nonsense",disgust,family
+"That's disgusting, how could dad even think of selling grandma's old house without asking us?",disgust,family
+"I don't believe you're actually defending brother's behavior, it's appalling",disgust,family
+"Just the thought of eating at aunt Mary's house again makes me queasy, remember the state of her kitchen last time?",disgust,family
+You can't be serious about inviting cousin Sarah to the wedding after what she did to me at the rehearsal dinner,disgust,family
+"What's wrong with you, suggesting we go to that filthy beach again where we all got food poisoning?",disgust,family
+"I'm still trying to process how you could be so okay with what happened at the family reunion, it's honestly making me sick",disgust,family
+"The fact that grandma had to deal with that kind of abuse from grandpa is just horrific, I don't know how you can downplay it",disgust,family
+"How can you even joke about something so serious, it's not funny at all",disgust,family
+"Ugh, don't remind me about the time we had to evacuate the cabin because of the pest infestation, it still gives me the creeps",disgust,family
+"The more I hear about what's going on with the family business, the more I want to distance myself from it, it's all just so shady",disgust,family
+"I'm beyond disgusted by the way some of our relatives are treating each other, can't we just have one drama-free gathering for once?",disgust,family
+"Stop trying to convince me that it's no big deal, what your friend did to our family is unforgivable and I won't just forget about it",disgust,family
+"Ugh, I know, I saw that video of the garbage pileup in our neighborhood and I'm still fuming about it",disgust,everyday life update
+"Are you kidding me, you think the new trash cans they installed are an improvement, they're disgusting",disgust,everyday life update
+"I just got back from the beach and the amount of litter was appalling, it's so disgusting how people can be so careless",disgust,everyday life update
+"I'm so grossed out by the cockroaches in my apartment, I've been trying to get the landlord to do something about it for weeks",disgust,everyday life update
+"I don't know how you can eat at that new restaurant, I heard their kitchen is filthy",disgust,everyday life update
+"The state of the public restrooms in this city is disgusting, I swear I've seen cleaner gas station bathrooms",disgust,everyday life update
+"I just can't believe the news about the water pollution in our town, it's absolutely disgusting",disgust,everyday life update
+"You won't believe what I found in my backyard, a huge pile of rotting food waste, I'm still trying to figure out who could have dumped it there",disgust,everyday life update
+"I'm so turned off by the new fast food joint that just opened up, have you seen the grease stains on the sidewalk outside",disgust,everyday life update
+"The smell in the subway is unbearable, it's like a mix of sweat and garbage, I'm surprised anyone can tolerate it",disgust,everyday life update
+"I know you're trying to be optimistic, but the conditions at the local animal shelter are deplorable, it's disgusting how those animals are being treated",disgust,everyday life update
+"The thought of eating at a buffet after seeing the way they handle food makes my stomach turn, it's just so unsanitary",disgust,everyday life update
+"I went to the park and saw people littering everywhere, it's disgusting how some people have no respect for the environment",disgust,everyday life update
+"The conditions in some of the nursing homes I've visited are appalling, it's disgusting how some people are treated when they're most vulnerable",disgust,everyday life update
+"Ugh, I know, I saw that video of the garbage-filled beach and it made me sick to my stomach, who does that?",disgust,everyday life update
+"I'm telling you, the state of the public restrooms in this city is absolutely disgusting, I won't even go in them anymore",disgust,everyday life update
+"I just got back from the grocery store and I'm still fuming about the expired milk they tried to sell me, can you believe it?",disgust,everyday life update
+"You think that's bad, I just found out my neighbor's dog has been getting into my trash again, I'm at my wit's end",disgust,everyday life update
+"I don't know how you can even think about eating at that new restaurant, I heard their kitchen is infested with cockroaches",disgust,everyday life update
+"The thought of those telemarketers calling me at all hours of the day and night makes my skin crawl, don't they have anything better to do?",disgust,everyday life update
+"I just saw the most horrific video of animal abuse and now I'm having trouble sleeping, it's just so disturbing",disgust,everyday life update
+"I went to the park with the kids and the playground was covered in trash and broken glass, it's a wonder nobody got hurt",disgust,everyday life update
+"You won't believe what I found in my backyard - a huge pile of rotting garbage that someone must have dumped there, I'm gagging just thinking about it",disgust,everyday life update
+"The smell in the subway this morning was unbearable, like a mix of sweat and garbage, I almost threw up",disgust,everyday life update
+"I'm still trying to process how someone could leave their dog in a hot car like that, it's just disgusting and cruel",disgust,everyday life update
+"I just got a notice that my rent is going up again and it's all because the landlord wants to line his own pockets, it makes me sick",disgust,everyday life update
+"The pollution in this city is getting worse and worse, I can barely breathe when I walk outside, it's disgusting",disgust,everyday life update
+"I just heard about the latest food recall and I'm so fed up with these companies prioritizing profits over people's health, it's just gross",disgust,everyday life update
+"Ugh, are you kidding me? You want to go to that new restaurant that just got a health code violation?",disgust,social plans
+"I'm really disappointed you'd even suggest going to the beach after what happened last time, it's just disgusting",disgust,social plans
+"No way, I'm not going to that concert, I heard the opening act is terrible and the whole thing is just going to be a mess",disgust,social plans
+"I don't know how you can even think about eating at a place that serves fried insects, that's just gross",disgust,social plans
+"You can't be serious about going to the amusement park on a weekend, it's going to be packed and filthy",disgust,social plans
+"I'm still trying to get over the fact that you want to go to a karaoke bar, isn't that just a petri dish for germs?",disgust,social plans
+I thought we agreed to never go back to that coffee shop after they got caught serving expired milk,disgust,social plans
+"Going to a music festival during flu season is just asking to get sick, are you crazy?",disgust,social plans
+"I swear, you have no idea what's considered acceptable in public, suggesting we go to a public pool in this heat is just disgusting",disgust,social plans
+"There's no way I'm going to that new club, I've heard the bathrooms are disgusting and the music is just noise pollution",disgust,social plans
+You're really going to make me go to your cousin's house for dinner after what she served us last time? That was inedible,disgust,social plans
+"I don't know what's wrong with you, but going to a crowded bar on St. Patrick's Day is just a recipe for disaster",disgust,social plans
+"Are you out of your mind? We're not going to that all-you-can-eat buffet, it's just a breeding ground for bacteria",disgust,social plans
+I thought we had better taste than to go to a restaurant that serves garbage like deep-fried Twinkies,disgust,social plans
+"Going to the carnival and eating all that greasy food is just going to make us sick, can't we do something else for once?",disgust,social plans
+"Are you kidding me, you're asking me to lend you money again after what happened last time?",disgust,personal favor or request
+"I'm still trying to process how you could even suggest that I help you with this, it's just gross",disgust,personal favor or request
+"No way, I'm not going to help you move out of your apartment, not after you trashed the last one",disgust,personal favor or request
+"I don't believe you're actually asking me to do this, it's disgusting",disgust,personal favor or request
+"Your request is not only ridiculous, but it's also incredibly inconsiderate",disgust,personal favor or request
+"I'm shocked you'd even think I'd be okay with this, let alone ask me to participate",disgust,personal favor or request
+"That's a huge favor to ask, and honestly, it makes my skin crawl",disgust,personal favor or request
+"I thought we were friends, but I guess I was wrong if you think I'd agree to something like this",disgust,personal favor or request
+"You're pushing your luck with this one, and to be honest, it's a bit repulsive",disgust,personal favor or request
+"I don't know what's wrong with you, but asking me to do this is just wrong on so many levels",disgust,personal favor or request
+"I need some time to think about this, but my initial reaction is definitely not positive",disgust,personal favor or request
+"This is not something I'm comfortable with, and I'm still trying to understand why you'd ask me",disgust,personal favor or request
+"Your timing couldn't be worse, and the request itself is just distasteful",disgust,personal favor or request
+"I'm extremely disappointed, but not surprised, that you'd ask me to get involved in something like this",disgust,personal favor or request
+"Honestly, I'm appalled by what you're asking me to do, and I don't think we should even be discussing this",disgust,personal favor or request
+"Are you kidding me, you're asking me to lend you money again after what happened last time?",disgust,personal favor or request
+"I'm still trying to process how you could even suggest that I help you with this, it's just disgusting.",disgust,personal favor or request
+"No way, I'm not going to help you move into a place that's infested with cockroaches, that's just gross.",disgust,personal favor or request
+"I don't know how you can expect me to agree to this after the way you treated me last time we hung out, it's repulsive.",disgust,personal favor or request
+"You're asking me to help you clean up after your dog again? That's just disgusting, can't you take care of your own pet?",disgust,personal favor or request
+"I'm not going to lie, I'm really disappointed in you for even asking me to do this, it's beneath me.",disgust,personal favor or request
+"I don't think I can stomach the thought of helping you with this, it's just too much for me to handle.",disgust,personal favor or request
+"Your request is not only disgusting, but it's also incredibly inconsiderate, I won't be helping you.",disgust,personal favor or request
+"I'm shocked that you would even think to ask me for a favor like this, it's appalling.",disgust,personal favor or request
+"Honestly, I'm still trying to get over the fact that you would ask me to do something so repulsive, I need some time to think.",disgust,personal favor or request
+"I don't know what kind of person you are, but asking me to help you with this is just wrong on so many levels.",disgust,personal favor or request
+"You're really pushing the limits of our friendship with this request, I'm not sure I want to continue being friends with someone who would ask me to do something so disgusting.",disgust,personal favor or request
+"I'm not going to sugarcoat it, your request is vile and I won't be helping you, don't ask me again.",disgust,personal favor or request
+"The fact that you would even ask me to do this makes me question our entire friendship, it's seriously disturbing.",disgust,personal favor or request
+"I'm at a loss for words, I don't know how you can expect me to help you with something that's so clearly wrong, it's just disgusting.",disgust,personal favor or request
+"Ugh, are you kidding me? I still can't believe you thought that was a good idea",disgust,friends
+"I'm seriously disgusted by what you just told me, how could you not see that coming?",disgust,friends
+"That's so gross, I don't know why you would even consider eating at a place like that",disgust,friends
+"I know you were joking, but seriously, that's not funny, it's just repulsive",disgust,friends
+"I'm still trying to get the image out of my head, thanks for sharing that with me",disgust,friends
+"No way, I'm not watching that video, I don't want to see something that's going to make me sick",disgust,friends
+"You can't be serious, that's just vile",disgust,friends
+"I don't know how you can stomach that kind of thing, it makes me ill just thinking about it",disgust,friends
+"That's not just disgusting, it's also really disturbing",disgust,friends
+I'm so disappointed in you for even suggesting we go to a place like that,disgust,friends
+"I don't want to hear any more about it, just the thought of it is making me queasy",disgust,friends
+"Gross, why would you even bring that up?",disgust,friends
+"I'm appalled by your lack of taste, that's just not something I want to be around",disgust,friends
+"That's completely repulsive, I don't know how you can joke about something like that",disgust,friends
+"Are you kidding me, you think it's okay to invite him to mom's birthday party after what he did?",disgust,family
+"I'm still trying to process how you can defend dad's behavior, it's just disgusting",disgust,family
+"No way, I won't let you convince me that what cousin John did was acceptable, it's vile",disgust,family
+"I don't know how you can even suggest that, didn't you see the state of their house when we visited?",disgust,family
+"After what happened at the last family reunion, I don't want anything to do with them, it's nauseating",disgust,family
+"Your casual attitude towards this is really upsetting, don't you have any morals?",disgust,family
+"Honesty, I'm appalled by your willingness to overlook aunt Mary's behavior, it's toxic",disgust,family
+"That's not something to joke about, it's seriously disgusting what they're doing",disgust,family
+"How can you expect me to be okay with this, it's like you're condoning their behavior or something",disgust,family
+The fact that you're even considering going to their house for dinner makes me sick,disgust,family
+"What's wrong with you, can't you see how wrong this is?",disgust,family
+"The more I think about it, the more disgusted I become, this is just not right",disgust,family
+"Don't you remember how they treated us when we were kids, it's despicable",disgust,family
+"It's not just about 'forgiving and forgetting', some things are just inexcusable",disgust,family
+"I won't be a part of this, it goes against everything I believe in, it's repulsive",disgust,family
+"Ugh, I know, I saw that video of the garbage-filled beach and I was appalled, how can people be so careless?",disgust,everyday life update
+"I'm still trying to get over what you told me about the state of the public restrooms in the city, it's disgusting",disgust,everyday life update
+"Are you kidding me, you had to deal with a cockroach infestation in your apartment? That's horrific",disgust,everyday life update
+"I felt sick to my stomach when I heard about the food poisoning outbreak at that new restaurant, I was really looking forward to trying it out",disgust,everyday life update
+"I know, I've been trying to avoid the news lately, all the corruption and scandals are just too much to handle",disgust,everyday life update
+"The thought of all those animals suffering in the puppy mill you mentioned makes me want to cry, it's just so inhumane",disgust,everyday life update
+"I'm so grossed out by what you said about the mold in your friend's basement, I can only imagine how toxic the air must be",disgust,everyday life update
+"The more I learn about the pollution in our local waterways, the more I want to scream, it's like nobody cares about the future",disgust,everyday life update
+You won't believe what I saw on my way to work this morning - a guy just throwing trash out of his car window like it was nothing,disgust,everyday life update
+"I'm beyond disgusted by the way that company is treating its employees, it's like they're not even human beings",disgust,everyday life update
+"The conditions at that music festival you went to sound awful, I can see why you were so put off by the filth and disorganization",disgust,everyday life update
+"I was horrified when I found out about the lead in the water supply, how could they let that happen?",disgust,everyday life update
+"The fact that someone would intentionally harm an animal is just reprehensible, I don't understand how people can be so cruel",disgust,everyday life update
+"What you're telling me about the sanitation at the gym is appalling, I'm definitely not going to renew my membership",disgust,everyday life update
+"I'm still fuming about the litter and vandalism in our neighborhood park, it's like some people have no respect for anything or anyone",disgust,everyday life update
+"Are you kidding me, you're asking me to lend you money again after what happened last time?",disgust,personal favor or request
+"I'm still trying to process how you could even suggest that I help you with this, it's just disgusting.",disgust,personal favor or request
+"No way, I'm not going to help you move again, remember how you 'accidentally' scratched my car last time?",disgust,personal favor or request
+"I don't think I've ever been more disgusted by a request in my life, what were you thinking?",disgust,personal favor or request
+You're really asking me to bail you out of this mess after you promised to be more responsible?,disgust,personal favor or request
+"I'm seriously considering blocking your number after getting your last message, that's just gross.",disgust,personal favor or request
+How could you even think to ask me for a favor after what you did to me last year?,disgust,personal favor or request
+"Your nerve never ceases to amaze me, but this time you've gone too far.",disgust,personal favor or request
+"I don't know what kind of friend you think I am, but I'm not going to enable your bad habits anymore.",disgust,personal favor or request
+"That's really low, even for you, I'm not going to fall for it.",disgust,personal favor or request
+"I'm appalled that you would ask me to lie for you, don't you have any integrity left?",disgust,personal favor or request
+"You're asking me to compromise my own values to help you out, no thanks.",disgust,personal favor or request
+"I'm still fuming from your last request, and now you're asking for another favor?",disgust,personal favor or request
+"Your lack of consideration is staggering, did you really think I'd agree to this?",disgust,personal favor or request
+"I'm ashamed to call you a friend after reading your last message, that's just wrong.",disgust,personal favor or request
+"Ugh, are you kidding me? I still can't believe you ate that expired yogurt and now you're complaining about being sick",disgust,friends
+I'm seriously disgusted by what you just told me - who does that to their pet?,disgust,friends
+"Honestly, I don't even know how you can walk into that place after what happened last time, it's just gross",disgust,friends
+"That's so repulsive, I don't think I'll ever be able to look at him the same way again",disgust,friends
+"I know you think it's funny, but I'm really put off by that joke, can we please just drop it?",disgust,friends
+You can't be serious about going back to that restaurant after they got caught serving spoiled food,disgust,friends
+"I'm still trying to get the image out of my head, thanks for sharing that disgusting story",disgust,friends
+"How can you even suggest we go to that filthy beach again, didn't you see all the trash and pollution last time?",disgust,friends
+"I had no idea you needed help moving this weekend, I'd be happy to lend a hand!",surprise,personal favor or request
+"Wait, you're asking me to dog sit for a whole month? That's a big favor, but I'll think about it.",surprise,personal favor or request
+"I'm shocked you're willing to lend me your car for the road trip, thanks so much!",surprise,personal favor or request
+"You want to borrow my apartment for your party? I'm surprised, but I suppose it's okay.",surprise,personal favor or request
+"I didn't think you'd actually ask me to be a groomsman, I'm honored!",surprise,personal favor or request
+A whole week at your beach house? You're too generous!,surprise,personal favor or request
+"I'm surprised you thought of me for this, but I'd love to help you with your yard work.",surprise,personal favor or request
+"You're really going to pay me back for the loan that quickly? That's great, thanks!",surprise,personal favor or request
+"I'm taken aback by your request, but I'll consider being a mentor for your cousin.",surprise,personal favor or request
+"Whoa, you're offering to help me move for free? That's amazing, thanks!",surprise,personal favor or request
+"I'm flabbergasted you're willing to watch my kids for a night, you're a lifesaver!",surprise,personal favor or request
+"I had no idea you were in such a bind, of course I'll help you with the groceries.",surprise,personal favor or request
+"You're giving me your old laptop? That's incredibly kind of you, thanks!",surprise,personal favor or request
+"I'm astonished you'd trust me with your prized possession, but I'll take good care of it.",surprise,personal favor or request
+"Seriously, you'll do all that work on my car for free? You're the best!",surprise,personal favor or request
+"Wow, I had no idea you'd be able to lend me your car for the whole weekend, thanks so much!",surprise,personal favor or request
+"I'm shocked you're willing to help me move on such short notice, you're a lifesaver!",surprise,personal favor or request
+"I didn't think you'd agree to watch my dog for a week, I owe you one!",surprise,personal favor or request
+"Seriously, you're going to drive all the way out to my place to pick me up? That's so sweet of you!",surprise,personal favor or request
+"I'm surprised you remembered my birthday, let alone offered to take me out for dinner!",surprise,personal favor or request
+"No way, you're offering to help me with my homework? I thought for sure you'd be busy with your own stuff.",surprise,personal favor or request
+"I'm really touched that you'd offer to lend me money to cover the repair costs, thanks for being so understanding.",surprise,personal favor or request
+"You're willing to babysit my kids for a night so I can go out with my husband? That's amazing, thank you!",surprise,personal favor or request
+"I had no idea you were available to help me with the yard work this weekend, that's a huge relief!",surprise,personal favor or request
+"I'm blown away that you'd offer to come with me to the doctor's appointment, I was dreading going alone.",surprise,personal favor or request
+"That's incredibly kind of you to offer to cook meals for me while I'm recovering, I don't know what I'd do without you.",surprise,personal favor or request
+"I didn't expect you to say yes to attending my family reunion with me, but I'm really glad you are!",surprise,personal favor or request
+You're really going to fly out to visit me for the holidays? That's the best surprise I've had all year!,surprise,personal favor or request
+"I'm so grateful you're willing to help me practice my presentation, I know I can count on you for honest feedback.",surprise,personal favor or request
+"Wow, I had no idea you were moving to a new apartment, how did you find a place so quickly?",surprise,everyday life update
+"I'm shocked to hear that you finally got tickets to the concert, I thought they were sold out!",surprise,everyday life update
+"You're going back to school? That's amazing, I didn't know you were considering it!",surprise,everyday life update
+"I'm surprised you liked the movie, I thought it was just okay",surprise,everyday life update
+"No way, you're getting a dog? What made you decide to get a pet?",surprise,everyday life update
+"I had no idea you were learning how to play the guitar, that's so cool!",surprise,everyday life update
+"You're going on a road trip? I'm jealous, I've been wanting to do that for ages",surprise,everyday life update
+"I'm really surprised to hear that you quit your job, what are you planning to do next?",surprise,everyday life update
+"I didn't know you were into hiking, you'll have to take me on a hike sometime",surprise,everyday life update
+"That's crazy, I just saw that restaurant on TV the other day and now you're telling me you ate there?",surprise,everyday life update
+"I'm shocked to hear that you're getting married, congratulations!",surprise,everyday life update
+"You're going to start your own business? That's a huge undertaking, but I have no doubt you'll succeed",surprise,everyday life update
+"I had no idea you were struggling with that, I'm so sorry to hear it",surprise,everyday life update
+"That's amazing news about the baby, I'm beyond thrilled for you!",surprise,everyday life update
+"I'm really surprised you're going to be traveling alone, aren't you a little nervous?",surprise,everyday life update
+"I had no idea Mom was planning a surprise party for Dad's birthday, thanks for filling me in!",surprise,family
+"Wait, you're saying Grandma is coming to visit next week? That's amazing, I haven't seen her in years!",surprise,family
+"I'm shocked to hear that your family is moving to the city, what made you decide on that?",surprise,family
+"No way, I had no idea cousin John was getting married, congratulations to him!",surprise,family
+"I'm really surprised to hear that you're taking a break from college, what's going on?",surprise,family
+"You're kidding me, right? Aunt Mary is learning how to surf at her age?",surprise,family
+"I just talked to Mom and she didn't mention anything about a family reunion, are you sure it's happening?",surprise,family
+"That's crazy, I didn't know your brother was starting his own business, what kind of business is it?",surprise,family
+"I had no idea you were planning a trip to Europe, how long have you been planning this?",surprise,family
+"I'm so surprised to hear that your family just got a dog, what's the dog's name?",surprise,family
+What? You're telling me that Grandma's famous recipe book is being published? That's incredible!,surprise,family
+"I'm shocked, I didn't know your parents were selling their house, where are they moving to?",surprise,family
+"You're really surprising me with all these changes, first the new job and now a new apartment?",surprise,family
+"I didn't see that coming, you're really going to miss your sister when she goes off to college, aren't you?",surprise,family
+"That's a huge surprise, I didn't know your family was planning a big vacation to Hawaii, lucky you!",surprise,family
+"I had no idea you were planning a trip to Europe, that sounds amazing!",surprise,friends
+"Wait, you're getting married? I hadn't heard anything about it, congrats!",surprise,friends
+"No way, I didn't know you'd been learning to play the guitar, can't wait to hear you play",surprise,friends
+"I'm shocked, I thought you were set on going to grad school, what made you change your mind?",surprise,friends
+"You're moving to New York? That's so exciting, I'm a little jealous actually",surprise,friends
+"I had no clue you'd been talking to him again, how's that going?",surprise,friends
+"That's crazy, I didn't know your family had a house in Hawaii, can I come visit?",surprise,friends
+"I'm surprised you didn't tell me about the party, I feel like I'm out of the loop",surprise,friends
+"You're quitting your job to start your own business? That's a huge risk, but I believe in you",surprise,friends
+"I didn't know you'd been feeling that way, thanks for being honest with me",surprise,friends
+"That's incredible news, I'm so happy for you, you deserve it",surprise,friends
+"I'm stunned, I thought for sure you'd gotten into your top choice college, what are you going to do now?",surprise,friends
+"I had no idea your mom was coming to visit, that's a nice surprise",surprise,friends
+"You're going skydiving? You know I'm terrified of heights, but I'll come watch you jump",surprise,friends
+"I'm really surprised you invited me to your wedding, I thought we hadn't spoken in ages, thanks for thinking of me",surprise,friends
+"I had no idea mom was planning a surprise party for dad's birthday, thanks for letting me know!",surprise,family
+"Wait, you're telling me that Emma is engaged? I didn't even know she was seeing someone seriously!",surprise,family
+"I'm shocked to hear that grandma is moving to a new house, I thought she loved her old place",surprise,family
+"You're kidding me, right? Alex is going to be a father? That's amazing news!",surprise,family
+"I had no idea you and your family were going to be in town this weekend, we should totally catch up",surprise,family
+"I'm so surprised to hear that your son got into his first choice college, congratulations!",surprise,family
+"I didn't know that your family was thinking of adopting a pet, what made you decide on a dog?",surprise,family
+"That's incredible news about your sister's new job, I know how much she's been wanting to make a career change",surprise,family
+"I'm stunned, I had no idea that your parents were getting a divorce, I'm so sorry to hear that",surprise,family
+You're telling me that Michael is running a marathon? I didn't know he was into long-distance running,surprise,family
+"I'm surprised to hear that you're moving back to our hometown, what made you decide to come back?",surprise,family
+"I had no idea that your family was planning a trip to Europe, that sounds like an amazing adventure",surprise,family
+"That's amazing news about your brother's new business, I know how much he's been working on it",surprise,family
+"I'm shocked to hear that your daughter is learning how to play the piano, I didn't know she was interested in music",surprise,family
+"I didn't know that your family was thinking of starting a garden, what kind of plants are you planning to grow?",surprise,family
+"I had no idea you were back in town, when did you get back?",surprise,social plans
+"Wait, you're inviting me to a party at your new place? I thought you were still unpacking!",surprise,social plans
+"No way, I've been trying to get tickets to that concert for months, how did you manage to score some?",surprise,social plans
+"I'm shocked you're free this weekend, I thought you had family visiting.",surprise,social plans
+You're really going to learn how to surf? I didn't think you were the adventurous type.,surprise,social plans
+"I had no clue Sarah was getting married, how did I miss that?",surprise,social plans
+"A road trip to the beach? That sounds amazing, I'm so down.",surprise,social plans
+"I've been looking for an excuse to try out that new restaurant, thanks for inviting me!",surprise,social plans
+You're moving to a new apartment? I thought you just signed a lease.,surprise,social plans
+"A game night? That sounds like so much fun, I haven't played board games in ages.",surprise,social plans
+"I'm surprised you're not busy with work, don't you have a deadline coming up?",surprise,social plans
+A weekend getaway to the mountains? I've been dying to get out of the city.,surprise,social plans
+"I didn't think you'd be up for hiking, you're not exactly the outdoorsy type.",surprise,social plans
+You're really going to start taking cooking classes? I'm impressed.,surprise,social plans
+"A spontaneous movie night? I love it, what time were you thinking?",surprise,social plans
+"I had no idea you were moving to a new place, how did this happen so suddenly?",surprise,everyday life update
+"Wow, I'm shocked to hear that you've decided to learn how to play the guitar, what inspired you?",surprise,everyday life update
+"I'm surprised you didn't tell me about the party earlier, I would have loved to join you!",surprise,everyday life update
+"That's amazing news about the baby, I had no idea you two were trying!",surprise,everyday life update
+"I just can't believe you've been keeping this secret about changing jobs for so long, why didn't you say anything?",surprise,everyday life update
+"You're really going to travel around Europe for a month? That sounds incredible, I'm a bit jealous!",surprise,everyday life update
+"I'm so surprised to hear that you're quitting your book club, I thought you loved it?",surprise,everyday life update
+"How did I not know that you've been taking cooking classes, that's so cool!",surprise,everyday life update
+"I've been trying to reach you for weeks, where have you been?",surprise,everyday life update
+"That's quite a surprise about your decision to go back to school, what made you choose this path?",surprise,everyday life update
+"I had no clue you were feeling that way about your current life, we should talk more about it",surprise,everyday life update
+"You're getting married? That's wonderful, I'm still in shock though!",surprise,everyday life update
+"I didn't see that coming at all, you're really adopting a pet?",surprise,everyday life update
+"This is completely out of the blue, but I'm happy for you and your new venture",surprise,everyday life update
+"I just can't get over the fact that you're moving to a different country, this is all so sudden!",surprise,everyday life update
+"Wait, you're moving to the city? I had no idea, how did I miss that?",surprise,casual catch-up
+"No way, I completely forgot that we're cousins with someone who knows your new neighbor, what a small world!",surprise,casual catch-up
+"You're engaged?! I'm beyond surprised, I thought you two were just dating casually",surprise,casual catch-up
+"I'm shocked, I didn't think you'd actually quit your job to travel, you're so brave!",surprise,casual catch-up
+"What, you're going back to school? That's amazing, I had no idea you were considering it",surprise,casual catch-up
+"I had no idea your family was planning a reunion, I'd love to come",surprise,casual catch-up
+"You're expecting twins? That's incredible, I'm so happy for you",surprise,casual catch-up
+"I'm surprised you're selling your car, I thought you loved that thing",surprise,casual catch-up
+"I didn't know you'd started painting again, I'd love to see some of your work",surprise,casual catch-up
+"You're getting a dog? That's so unexpected, but I'm sure you'll love it",surprise,casual catch-up
+"I'm stunned, I had no idea you'd been accepted into that prestigious program",surprise,casual catch-up
+"I've been out of the loop, what's going on with you and your new business venture?",surprise,casual catch-up
+"That's hilarious, I had no idea you'd run into my old friend at the concert",surprise,casual catch-up
+"I'm so surprised to hear that you're moving back to our hometown, what made you decide to do that?",surprise,casual catch-up
+"You're learning how to play the guitar? That's awesome, I've always wanted to learn myself",surprise,casual catch-up
+"I had no idea mom was planning a surprise party for dad's birthday, thanks for letting me know!",surprise,family
+"Wait, you're telling me cousin John is getting married? That's out of nowhere!",surprise,family
+"I'm shocked to hear that grandma's moving to a new house, I thought she loved her old place.",surprise,family
+"You're kidding me, right? Aunt Mary is learning how to surf?",surprise,family
+"I just spoke to mom yesterday and she didn't mention anything about a family reunion, wow!",surprise,family
+"I've never heard of that side of the family having a reunion, what's the story behind it?",surprise,family
+How did I not know that my sister was applying to college out of state?,surprise,family
+That's amazing news about your engagement! I had no idea you two were that serious.,surprise,family
+"I had no clue your mom was coming to visit, I thought she was still living abroad.",surprise,family
+"I'm really surprised to hear that you're moving back home, what made you decide that?",surprise,family
+"Dad's retiring? That's huge news, I thought he was going to keep working forever.",surprise,family
+"I didn't know you were friends with our cousin's kids, how did you meet them?",surprise,family
+Grandpa's selling his old car? I thought that was his baby!,surprise,family
+You're serious about running a marathon with uncle Mike? That's quite a challenge!,surprise,family
+"I've never heard of our family having any famous ancestors, do tell!",surprise,family
+"Wait, you're moving to New York? That's amazing, I had no idea!",surprise,casual catch-up
+"I'm shocked, I thought you were happy with your current job, what made you decide to leave?",surprise,casual catch-up
+"No way, I haven't seen that movie in years, I'm surprised you remember it!",surprise,casual catch-up
+"You're getting married? Congratulations, that's incredible news!",surprise,casual catch-up
+"I had no idea you were learning how to play the guitar, that's so cool!",surprise,casual catch-up
+"I'm surprised you didn't tell me about your trip to Europe, how was it?",surprise,casual catch-up
+"That's hilarious, I'm shocked you tried skydiving and loved it!",surprise,casual catch-up
+"I'm stunned, I thought you were going to stay in the city forever, what made you want to move to the countryside?",surprise,casual catch-up
+"I've never been to that restaurant, but I've heard great things, I'm surprised you didn't like it!",surprise,casual catch-up
+"Wow, I didn't know you were friends with my cousin, small world!",surprise,casual catch-up
+"I'm surprised you're not going to the concert, I thought you loved that band!",surprise,casual catch-up
+"That's crazy, I had no idea your family had a vacation home in Hawaii, lucky you!",surprise,casual catch-up
+"I'm shocked, I thought you were done with school, what made you decide to go back?",surprise,casual catch-up
+"You're starting your own business? That's amazing, I'm so surprised and proud of you!",surprise,casual catch-up
+"I've never heard of that hiking trail, I'm surprised you found it and loved it, we should go together sometime!",surprise,casual catch-up
+"Wait, you're moving to Australia? That's huge news, I had no idea!",surprise,casual catch-up
+"I'm shocked you finally learned how to cook, what's your secret?",surprise,casual catch-up
+"No way, I didn't know you were getting married, congratulations!",surprise,casual catch-up
+"I had no idea you were quitting your job, what made you decide that?",surprise,casual catch-up
+"You're going skydiving for your birthday? That's insane, I'm surprised you're brave enough!",surprise,casual catch-up
+"I'm surprised I didn't know about the party, thanks for inviting me last minute!",surprise,casual catch-up
+Really? You're going back to school? I thought you were done with studying!,surprise,casual catch-up
+"I'm shocked you sold your car, what are you going to do for transportation now?",surprise,casual catch-up
+"I didn't know you were related to a celebrity, that's so cool!",surprise,casual catch-up
+"You're going on a hot air balloon ride? That sounds amazing, I'm a bit jealous!",surprise,casual catch-up
+"I had no idea you were writing a book, that's a huge undertaking, good luck!",surprise,casual catch-up
+"I'm surprised you're taking a break from social media, how's that going?",surprise,casual catch-up
+"No way, you're adopting a pet? What kind and when do I get to meet it?",surprise,casual catch-up
+"I didn't know you were changing careers, what made you want to switch?",surprise,casual catch-up
+"You're going to travel the world for a year? That's my dream, I'm so surprised and a bit envious!",surprise,casual catch-up
+"I had no idea you were thinking of moving to the city, what made you decide that?",surprise,everyday life update
+"Wait, you're getting married? Congratulations, I had no idea you two were that serious!",surprise,everyday life update
+"I'm shocked to hear that you quit your job, what are you planning to do now?",surprise,everyday life update
+"You're coming to visit next weekend? That's amazing, I wasn't expecting to see you so soon!",surprise,everyday life update
+"I'm surprised you liked that movie, I thought it was just okay, what did you like about it?",surprise,everyday life update
+"No way, you're going back to school? I didn't think you were interested in pursuing a degree",surprise,everyday life update
+"I had no idea your family was planning a trip to Europe, that sounds incredible!",surprise,everyday life update
+You're selling your car? What made you decide to get rid of it?,surprise,everyday life update
+"I'm so surprised to hear that you're learning how to play the guitar, I didn't know you were interested in music",surprise,everyday life update
+"I didn't think you'd actually go through with getting a tattoo, how does it look?",surprise,everyday life update
+"You're changing your major? That's a big decision, what made you choose something new?",surprise,everyday life update
+"I'm shocked to hear that your favorite restaurant closed down, that's so sad!",surprise,everyday life update
+"I had no idea you were planning a surprise party for your sister's birthday, that's so sweet of you",surprise,everyday life update
+"You're moving in with your boyfriend? That's a big step, how are you feeling about it?",surprise,everyday life update
+"I'm surprised you're taking a break from social media, what made you decide to do that?",surprise,everyday life update
+"I had no idea you were thinking of moving back to the city, what made you decide that?",surprise,everyday life update
+"Wow, a new puppy, that's amazing! I'm shocked you decided to get one on such short notice, how's the adjustment going?",surprise,everyday life update
+"I'm really surprised to hear that you quit your job, I thought you loved working there, what happened?",surprise,everyday life update
+"No way, you're getting married next month? That's so soon, I had no idea things were that serious!",surprise,everyday life update
+"I just can't believe you're going to be an aunt, I'm still trying to wrap my head around it, how's your sister doing?",surprise,everyday life update
+"You're telling me you just ran into our old friend from high school at the grocery store? What are the chances, that's crazy!",surprise,everyday life update
+"I got your message and I'm doing alright, just been busy with school and stuff",neutral,everyday life update
+"Yeah, I ended up going to the movies on Friday, it was okay",neutral,everyday life update
+"I've been meaning to call you, but I forgot my phone at home that day",neutral,everyday life update
+"The weather's been pretty weird lately, one day it's hot and the next it's cold",neutral,everyday life update
+"I'm still looking for a new place, but it's taking longer than I thought",neutral,everyday life update
+"I started taking a new class on Tuesdays, so my schedule's a bit different now",neutral,everyday life update
+"I did try that new restaurant, the food was decent",neutral,everyday life update
+"My sister's coming over this weekend, so we're gonna hang out",neutral,everyday life update
+"I've been trying to get back into reading, but it's hard to find the time",neutral,everyday life update
+"I went to the gym a few times, but I need to go more often",neutral,everyday life update
+"The exam was pretty tough, but I think I did alright",neutral,everyday life update
+"I'm planning on visiting my grandparents next month, I'll let you know when",neutral,everyday life update
+"I did watch that new show, it's not bad, but it's not great either",neutral,everyday life update
+"I've been thinking about getting a new bike, my old one's getting pretty old",neutral,everyday life update
+"I might go to the beach next weekend, depending on the weather",neutral,everyday life update
+I got your message and I'll talk to mom about it this weekend,neutral,family
+"Yeah, I think we should all meet up for dinner next Friday",neutral,family
+"I'm not sure what time we'll be arriving, I'll let you know when we have a better idea",neutral,family
+I can pick up some groceries on my way over if you want,neutral,family
+"The kids are looking forward to seeing their cousins, thanks for organizing",neutral,family
+I was thinking we could go to the park on Saturday if the weather's nice,neutral,family
+Let me know what you need me to bring and I'll take care of it,neutral,family
+"I'm still trying to figure out my schedule, but I'll get back to you soon",neutral,family
+We can stay for a few days if that's okay with you,neutral,family
+"I wasn't aware that they were coming, but that sounds like fun",neutral,family
+"I've been meaning to call you, how was your week",neutral,family
+I'll ask dad about the family tree and see what he says,neutral,family
+"We're all set for the 12th, see you then",neutral,family
+I was thinking of making my famous chicken parmesan for dinner,neutral,family
+I'll send you the pictures from the reunion once I upload them to my computer,neutral,family
+I got your message and I'm looking at my schedule to see when I'm free to meet up,neutral,friends
+"Yeah, that sounds about right, I think the movie starts at 7",neutral,friends
+"I was thinking we could grab dinner before the concert, want to try that new place?",neutral,friends
+"I'm not sure what you're referring to, can you remind me?",neutral,friends
+"Okay, I'll send you the address and you can come over whenever you're ready",neutral,friends
+"I've been meaning to ask you, have you talked to Sarah lately?",neutral,friends
+"Not much is new with me, just the usual stuff, how about you?",neutral,friends
+"I think I'll be able to make it to the party, but I'll have to leave a bit early",neutral,friends
+"That's a good point, I didn't think of it that way",neutral,friends
+I'll have to check my calendar and get back to you about the trip,neutral,friends
+"I'm not really sure what to expect, but I'm looking forward to it",neutral,friends
+"I was thinking of bringing a salad to the potluck, what about you?",neutral,friends
+"I've been listening to a lot of music lately, have you heard any good albums?",neutral,friends
+"I'm still trying to decide what to get her for her birthday, do you have any ideas?",neutral,friends
+"I think we should plan something for next weekend, want to start making plans?",neutral,friends
+"I got your message and I'm looking at the photos you sent, the kids have grown so much",neutral,family
+"Yes, we're planning to come over for dinner next weekend, what time were you thinking?",neutral,family
+"I've been meaning to call Grandma, thanks for reminding me",neutral,family
+"The recipe you asked for is the same one Mom used to make, I'll send it to you later",neutral,family
+"I'm not sure about the dates yet, but I'll let you know as soon as I can confirm",neutral,family
+"I agree, it's been too long since we all got together, we should plan something soon",neutral,family
+I'll ask Dad about the old family photos and see if he can dig them up,neutral,family
+"That sounds like a good idea, I'll talk to the others and see what they think",neutral,family
+"I'm not sure what to get the kids for their birthday, do you have any suggestions?",neutral,family
+"The weather forecast says it might rain on Saturday, so we might need to adjust our plans",neutral,family
+"I was thinking we could meet at the park at 2 pm, does that work for you?",neutral,family
+"I've been going through some old boxes and I found some stuff that belongs to you, I'll send it over",neutral,family
+"I don't know if I can make it to the reunion, I'll have to check my schedule",neutral,family
+"I'll send you the address and phone number of the hotel, just in case you need it",neutral,family
+"Let me know when you're free and we can catch up, it's been a while",neutral,family
+"I got your message and I'm thinking about it, will let you know my decision soon",neutral,personal favor or request
+"I can lend you the book, but I need it back by next month",neutral,personal favor or request
+"Okay, that sounds good, I'll pick you up at 5 pm on Saturday",neutral,personal favor or request
+"I'm not sure if I can make it to the party, I have a lot going on that day",neutral,personal favor or request
+"yeah, I can help you move, what time were you thinking?",neutral,personal favor or request
+"I'll have to check my schedule, but I might be able to dog sit for you",neutral,personal favor or request
+"I can give you a ride to the airport, just let me know what time your flight is",neutral,personal favor or request
+"Okay, I've added you to the list, you'll get the invites soon",neutral,personal favor or request
+"I'm still thinking about the plans for the weekend, will get back to you",neutral,personal favor or request
+"I can water your plants while you're away, no problem",neutral,personal favor or request
+"I've sent you the documents, let me know if you need anything else",neutral,personal favor or request
+"Sure, I can help you with that, just let me know what you need me to do",neutral,personal favor or request
+"I'm not sure what time I'll be free, but I'll meet you there when I can",neutral,personal favor or request
+"I've booked the hotel room, you can pay me back when you can",neutral,personal favor or request
+"I can show you around the city, just let me know when you're free",neutral,personal favor or request
+"I got your message and I'm thinking about it, will get back to you soon",neutral,family
+"Yeah, Mom's birthday is next Saturday, we should finalize the plans by then",neutral,family
+"I've been looking at the family tree you sent, it's really interesting to see all the connections",neutral,family
+"I'm free to meet up on Sunday, what time were you thinking?",neutral,family
+"I've attached the pictures from the reunion, let me know if you need any more",neutral,family
+"I'm not sure about the recipe, I think Aunt Mary has it written down somewhere",neutral,family
+"The kids are doing alright, just getting ready for school to start",neutral,family
+"I've been meaning to ask, how's the garden coming along?",neutral,family
+"We should catch up soon, it's been a while since we last spoke",neutral,family
+"I've sent you the details for the hotel, let me know if you need anything else",neutral,family
+"I'm still looking for the old photo album, I'll send you some pictures when I find it",neutral,family
+The weather forecast says it's going to be sunny on the day of the picnic,neutral,family
+"I've talked to Dad and he's okay with the plan, so we can go ahead with it",neutral,family
+"I'm not sure what time we'll be arriving, I'll let you know as soon as I can",neutral,family
+"I've made a list of the things we need to bring, I'll send it to you later today",neutral,family
+"I'm free on Saturday, what time were you thinking of meeting up",neutral,social plans
+"Sounds good to me, I'll send you the address later",neutral,social plans
+"I'm not sure yet, I'll have to check my schedule and get back to you",neutral,social plans
+"Okay, that works for me, see you then",neutral,social plans
+"Yeah, I can make it to the park at 2, looking forward to it",neutral,social plans
+I was thinking we could grab lunch first and then head to the museum,neutral,social plans
+"If it's nice out, we could always just stay in the park and have a picnic instead",neutral,social plans
+"That's a good point, maybe we should just stick with the original plan",neutral,social plans
+"I'm okay with either option, whatever you prefer is fine with me",neutral,social plans
+"I've got a few things to take care of in the morning, but I should be done by noon",neutral,social plans
+"We can always adjust the plans if something comes up, no big deal",neutral,social plans
+"I'm still deciding between the two restaurants, I'll let you know which one I choose",neutral,social plans
+"Either way, I'm looking forward to spending the day with you",neutral,social plans
+Let me know if you need any help with the preparations or anything,neutral,social plans
+"I'll bring the snacks and you can bring the drinks, sound like a plan",neutral,social plans
+"I got your message and I'm thinking about it, will let you know soon",neutral,personal favor or request
+"Yeah, I can lend you the book, but I need it back by next month",neutral,personal favor or request
+"I've been meaning to organize my closet, so sure, you can have the boxes",neutral,personal favor or request
+"I'm not sure if I can make it to the party, I'll have to check my schedule",neutral,personal favor or request
+"The toolbox is in the garage, you can borrow it anytime",neutral,personal favor or request
+"I can give you a ride to the airport on Friday, what time is your flight?",neutral,personal favor or request
+"I've already spoken to Mike about it, he's okay with it",neutral,personal favor or request
+"The instructions are on the website, you can download them from there",neutral,personal favor or request
+"I'm still waiting to hear back from them, will keep you updated",neutral,personal favor or request
+"You can stay at my place for a few days, but after that, you'll need to find another place",neutral,personal favor or request
+"I've sent you the document, let me know if you need anything else",neutral,personal favor or request
+"I can help you move on Saturday, but I won't be able to lift anything heavy",neutral,personal favor or request
+"I've never been to that restaurant, but I've heard good things about it",neutral,personal favor or request
+"The keys are under the mat, you can let yourself in",neutral,personal favor or request
+"I'll make sure to water your plants while you're away, don't worry about it",neutral,personal favor or request
+I got your message and I'm looking at my schedule to figure out when I can visit,neutral,family
+"Yeah, Mom's birthday is coming up, I was thinking we could get her something together",neutral,family
+"I'm not sure what time we'll be arriving, I'll let you know as soon as I can",neutral,family
+"I've been meaning to ask, how's Dad doing after his surgery?",neutral,family
+"I think we should plan something for the holiday, maybe a family dinner",neutral,family
+"I'm free most weekends, so just let me know which one works best for you",neutral,family
+"I was thinking we could take the kids to the park on Saturday, weather permitting",neutral,family
+I've been looking at some family photos and I found some old ones of Grandma,neutral,family
+"I'm not sure if I can make it to the reunion, but I'll try my best",neutral,family
+I was talking to Sarah and she said she might be able to come visit next month,neutral,family
+"I'll send you the recipe for the cake we had at Christmas, it was a big hit",neutral,family
+"I'm trying to get everything organized for the move, it's a lot of work",neutral,family
+"I think we should start making plans for the summer vacation, it's not too early",neutral,family
+I've been going through some old boxes and I found some stuff that belongs to you,neutral,family
+"I'll pick up some groceries on my way over, do you need anything specific?",neutral,family
+"I got your message and I've been thinking about the family reunion, I'm still not sure if I can make it but I'll let you know soon",neutral,family
+"I was talking to mom the other day and she mentioned that dad's birthday is coming up, we should probably start making plans",neutral,family
+"I haven't seen the kids in a while, how are they doing in school?",neutral,family
+I've been looking at the family tree you sent me and I noticed there are a few missing names,neutral,family
+"I'm not sure what time we'll be arriving, but I'll make sure to give you a call when we're close",neutral,family
+I've been going through some old family photos and I found a few that I think you'd like,neutral,family
+I talked to your sister and she's going to meet us at the restaurant at 7,neutral,family
+I'm still trying to figure out how to use that family history website you told me about,neutral,family
+"I was thinking we could have a picnic for the family gathering this year, what do you think?",neutral,family
+"I got the package you sent me, thanks for the old family recipe book",neutral,family
+"I've been meaning to ask you, do you have any updates on grandma's health?",neutral,family
+"I'm not sure if I can make it to the family dinner this week, but I'll try my best",neutral,family
+I've been looking at flights and I think I've found a good deal for the trip to see the relatives,neutral,family
+I was talking to your brother and he said he's going to bring his new girlfriend to the family BBQ,neutral,family
+I've been going through some old family documents and I found a few interesting letters from our ancestors,neutral,family
+"I'm doing alright, just got back from the grocery store and started cooking dinner",neutral,everyday life update
+"Yeah, I moved the party to next Saturday, I'll send out the updated invites soon",neutral,everyday life update
+"I was thinking of going to the beach this weekend, the weather forecast looks good",neutral,everyday life update
+"I finally finished organizing my closet, it took me a whole day but it's done now",neutral,everyday life update
+"I've been meaning to call you, how was your trip to visit your family?",neutral,everyday life update
+"The movie was okay, I wouldn't say it was the best I've seen but it was entertaining",neutral,everyday life update
+"I'm still looking for a new job, it's taking a bit longer than I expected",neutral,everyday life update
+"The traffic was terrible this morning, I left the house an hour early and still got stuck",neutral,everyday life update
+"I've been trying to get into a new exercise routine, I went for a run yesterday and felt pretty good",neutral,everyday life update
+"My sister is coming over for dinner tonight, I'm making her favorite dish",neutral,everyday life update
+"I was thinking of taking a weekend trip to the mountains, have you ever been?",neutral,everyday life update
+"The new restaurant downtown is really good, I went there with some friends last night",neutral,everyday life update
+"I've been trying to learn how to play the guitar, it's harder than it looks",neutral,everyday life update
+"I got a new book in the mail yesterday, I'm excited to start reading it",neutral,everyday life update
+"I'm planning on doing some yard work this weekend, the garden is looking a bit messy",neutral,everyday life update
+I got your message and I'm looking at my calendar to figure out when I can visit,neutral,family
+"Yeah, mom's birthday is coming up, we should probably start making plans",neutral,family
+I think we should ask dad what he wants to do for the holiday,neutral,family
+"I'm not sure what time I'll be arriving, I'll let you know as soon as I can",neutral,family
+I was thinking we could have dinner at my place on Friday,neutral,family
+I'll send you the pictures from the reunion as soon as I can upload them,neutral,family
+"I'm not sure if I can make it to the family gathering, I have a lot going on",neutral,family
+I'll talk to my sister and see what she thinks about the idea,neutral,family
+I'm looking forward to seeing you all at the barbecue,neutral,family
+I think we should make a list of everything we need to bring,neutral,family
+I'm still trying to decide what to get mom for her birthday,neutral,family
+I'll meet you at the park at 2pm on Saturday,neutral,family
+I was thinking we could take a trip to the beach for spring break,neutral,family
+"I'm not sure what's going on with my brother, I haven't talked to him in a while",neutral,family
+I'll send you an update as soon as I hear back from my cousin,neutral,family
+"I got your message and I'm doing alright, just been busy with school and stuff",neutral,everyday life update
+"Yeah, I saw that movie last weekend, it was pretty good",neutral,everyday life update
+"I've been meaning to try out that new restaurant, maybe we can go next week",neutral,everyday life update
+"I'm free on Saturday, what time were you thinking of meeting up",neutral,everyday life update
+"I've been looking into those classes, I'll let you know if I find anything interesting",neutral,everyday life update
+"The weather has been really crazy lately, I'm so over this rain",neutral,everyday life update
+"I started reading that book you recommended, it's okay so far",neutral,everyday life update
+"I'm not sure what I'm doing for Thanksgiving yet, I'll have to get back to you",neutral,everyday life update
+"I've been trying to get into a routine, wake up earlier and all that",neutral,everyday life update
+"I saw your post about the concert, I'm jealous you got to go",neutral,everyday life update
+"I've been thinking about getting a new phone, mine's been acting up",neutral,everyday life update
+"I'm almost done with my project, just a few more days of work",neutral,everyday life update
+"I've been watching a lot of TV shows lately, have you seen anything good",neutral,everyday life update
+"I'm planning on going to the gym more often, try to get in shape",neutral,everyday life update
+"I'll have to send you some pictures from my trip, I forgot my camera charger though",neutral,everyday life update
+"I'm free on Saturday, what time were you thinking of meeting up?",neutral,social plans
+"Yeah, that sounds like a good idea, I'll check the movie times and get back to you",neutral,social plans
+"I was thinking we could grab dinner at that new place, have you been there before?",neutral,social plans
+"If the weather's good, the park sounds like a great spot for a picnic, I'll bring some sandwiches",neutral,social plans
+"I'm not sure what my schedule looks like yet, can you send me the details of the party so I can take a look?",neutral,social plans
