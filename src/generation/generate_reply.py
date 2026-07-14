@@ -15,6 +15,7 @@ from tone_rulebook import get_tone_instruction
 
 MODEL_PATH = "models/bert_emotion_model"
 GROQ_MODEL = "llama-3.3-70b-versatile"
+FALLBACK_MODEL = "llama-3.1-8b-instant"
 EKMAN_CATEGORIES = ["joy", "sadness", "anger", "fear", "disgust", "surprise", "neutral"]
 
 # Load everything once
@@ -38,7 +39,14 @@ def detect_emotion(email_text):
 
 
 def build_prompt(incoming_email, detected_emotion, tone_instruction, retrieved_replies):
-    examples_text = "\n\n".join([f"- {r['text']}" for r in retrieved_replies])
+    if retrieved_replies:
+        examples_text = "\n\n".join([f"- {r['text']}" for r in retrieved_replies])
+        style_block = f"""Examples of how this user has written replies in the past:
+{examples_text}
+
+Pay close attention to sentence length, punctuation habits, and word choice in these examples, and mirror them closely in your reply."""
+    else:
+        style_block = "No strong style examples were found for this user, so write in a natural, neutral professional tone."
 
     prompt = f"""You are replying to the following email on behalf of the user.
 
@@ -48,27 +56,43 @@ Incoming email:
 Detected emotion in the incoming email: {detected_emotion}
 Tone guidance for the reply: {tone_instruction}
 
-Examples of how this user has written replies in the past (match this style and phrasing):
-{examples_text}
+{style_block}
 
-Write a natural, appropriately concise reply to the incoming email above. Follow the tone guidance, and write in a style similar to the examples shown. Only output the reply text, nothing else.
+Write a natural, appropriately concise reply to the incoming email above. Follow the tone guidance, and match the user's style as shown above where possible. Only output the reply text, nothing else.
 """
     return prompt
 
 
-def generate_reply(incoming_email, top_k=3):
+def call_groq_with_fallback(prompt):
+    last_error = None
+    for model in [GROQ_MODEL, FALLBACK_MODEL]:
+        try:
+            response = groq_client.chat.completions.create(
+                model=model,
+                messages=[{"role": "user", "content": prompt}],
+                temperature=0.7,
+            )
+            return response.choices[0].message.content.strip()
+        except Exception as e:
+            err = str(e)
+            if "rate_limit_exceeded" in err or "429" in err:
+                print(f"  {model} hit daily limit, trying next model...")
+                last_error = e
+                continue
+            else:
+                raise
+    raise Exception(f"All models exhausted their daily limits. Last error: {last_error}")
+
+
+def generate_reply(incoming_email, top_k=5, min_similarity=0.55):
     detected_emotion = detect_emotion(incoming_email)
     tone_instruction = get_tone_instruction(detected_emotion)
-    retrieved_replies = retrieve_similar_replies(incoming_email, retrieval_index, top_k=top_k)
+    all_retrieved = retrieve_similar_replies(incoming_email, retrieval_index, top_k=top_k)
+    retrieved_replies = [r for r in all_retrieved if r["similarity"] >= min_similarity]
 
     prompt = build_prompt(incoming_email, detected_emotion, tone_instruction, retrieved_replies)
 
-    response = groq_client.chat.completions.create(
-        model=GROQ_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        temperature=0.7,
-    )
-    reply = response.choices[0].message.content.strip()
+    reply = call_groq_with_fallback(prompt)
 
     return {
         "incoming_email": incoming_email,
