@@ -1,0 +1,1153 @@
+incoming_email,real_reply,generated_reply,detected_emotion,rougeL_f1,bleu,content_cosine_similarity,style_cosine_similarity
+"We do not appear to have received your fax of the NDA.  Can you please fax
+it to my attention at 713/646-3490 and I will distribute it to the members
+of the Enron Team.  Thanks!
+
+
+
+
+                  ","Thanks!
+
+
+
+	RHarris@Credit2B.com
+		 
+
+
+Coming down first thing.","I apologize for the delay, and I am pleased to hear that we are fully executed.  I will resend the fax of the NDA to your attention at 713/646-3490, and appreciate your assistance in distributing it to the members of the Enron Team.  Thanks again for your help in moving this process forward.",joy,0.031746031746031744,0.0,0.2127961665391922,0.3867933187134487
+"Where are we with the following Enfolios:
+-Select Energy Inc
+-South Jersey Resources LLC","At Ed's request I sent him  Select's draft for review on 7/30.  He requested the agreement not be sent prior to his review,  I await instruction.  Concerning South Jersey,  I sent the draft to you on ",It looks like there are some Enfolios that need to be reviewed.  Are Select Energy Inc and South Jersey Resources LLC affiliated with any of our current projects or are these new opportunities we are exploring?  Could you provide some additional context regarding these companies?,surprise,0.09433962264150944,0.012923260222079399,0.3329993188381195,0.29302300657663083
+"how bout today at 400
+
+
+
+when can i come by and have a detailed discussion with you re fundamentals--i 
+am very interested in your opinions and i dont get here them in the TR meeting
+
+Jen Fraser
+Enron","sure
+
+
+
+today sucks--friday after the close?
+
+Jen Fraser
+Enron Global Markets Fundamentals","That sounds great, Jen! I'd love to discuss fundamentals with you in more detail. Today at 4:00 works perfectly for me. Your insights on LNG and nat gas trading are spot on, and I'm excited to dive deeper into the analysis. Looking forward to our meeting!",joy,0.06451612903225806,0.0065056119086392495,0.40282994508743286,0.29306488795555197
+"Gerald & Stacy,
+
+I didn't which of you would have the most time to deal with this, but, I am responding to an RFP for provide gas to several Frito Lay plants in California for the term Dec, 2001 throu","Stacy and Gerald -
+
+There are no credit concerns with respect to Frito-Lay, but I have a question surrounding the ""Adequate Assurances"" language.  In the ""Special Provisions"" document below, Item 6 st","I will review the attached GISB with special provisions and the confirmation form for the Frito Lay plants in California. I will ensure that all requested modifications to the contract form are submitted with the RFP response by the deadline of noon central time on Thursday, Nov. 15.",neutral,0.13636363636363635,0.010283694101233129,0.42143604159355164,0.21953338151797652
+"Please mark your calendar for a meeting with:
+
+
+Frank Hayden
+Reg. Value @ Risk
+April 26th
+3 - 4pm
+rm 3125b
+
+
+
+Thanks 
+
+Tjae Black
+x35800","Frank, 
+regarding simulating power prices in VAR we might discuss the following items
+and show some results:
+1. Clustering for power:
+	- clustering based on historical prices and correlations from the","CALENDAR ENTRY: CONFIRMATION
+
+Description:
+Meeting with Frank Hayden - Reg. Value @ Risk
+
+Time: 
+April 26th, 3:00 PM - 4:00 PM (Central Standard Time)
+
+Location: 
+Room 3125b
+
+Detailed Description:
+I have marked my calendar for the meeting as requested. Looking forward to it! 
+
+Thanks, 
+Tjae Black",joy,0.06896551724137932,0.005420403502682003,0.02042051963508129,0.271630971136128
+"I've went through the current list and provided the dates of those who have accepted the certificate of compliance.  The people in blue have not complied.  While I was at it, I looked to ensure all th","If we haven't already, can we approach all and ask them to sign. That is all we can do. If the refuse, please write down an explanation and send to Michelle. I may have been under the mistaken impress","I've reviewed the updated list and noticed the unexpected information regarding David's termination date. Could you please clarify or provide more details about the circumstances surrounding his termination on 12/14/01, given that he received a retention payment? If you have any additional information or context, please let me know.",surprise,0.1,0.010035600064592908,0.04120026156306267,0.23551278247645027
+"I am thoroughly confused - we are not putting the master on line.  Where is the short form GTC?  Please provide short form GTC today -  thanks.
+
+Louise:
+
+Attached please find the GTCs for power (with ","Louise:
+
+As per my voice mail and last e-mail, I would very much like to discuss this issue with you.  
+
+But just in case we are not able to discuss this issue today, I wanted to make sure that you ha","Leslie, 
+I was under the impression we were not moving forward with the EEI Master Agreement online.  Can you please clarify why we are using the EEI on-line contract as opposed to the traditional GTCs?  Also, I still need the short form GTC as requested. 
+Thanks.",surprise,0.22429906542056074,0.017054484196495853,0.4279254674911499,0.16680236191799244
+"EECC may have this.  Can you check with whoever your team is working
+with,
+or do you want a copy job of what was in the master agreement?
+
+Kay
+09:17
+AM ---------------------------
+
+
+""Thompson, Peter J","No one has said anything to me about closing next week.  Lee Johnson is on 
+vacation next week also, so GE won't be around.
+
+Kay
+
+
+
+
+""Thompson, Peter J."" <peterthompson@akllp.com> on 12/22/2000 09:44:","I wasn't expecting this to be an issue. Can you please clarify what's going on with the West LB Agreement and Exhibit B-1? I'll check with my team and see if we have an electronic version, or if we need to get a copy from Lee. 
+
+Thanks,
+Kay",surprise,0.10344827586206896,0.020147125299218107,0.3123073875904083,0.25508890379100074
+"Cara.
+
+I'm going home for the weekend and I thought I would let you know the
+procedure to follow to get your schedules at MEAD scheduled real time.
+
+These are the schedules that are in as a preschedul","PLEASE MAKE SURE THESE GET IMPLEMENTED
+
+C","I just wanted to confirm that I understand the procedure for getting the schedules at MEAD scheduled in real time. To recap, the prescheduled tags are TAG 0025726, TAG 0025777, and MSCGO1 TAG MSCI113, and any leftover mw's will need to be submitted as a real-time tag no earlier than 4 hours before the schedule runs. I will make sure to call PSCO marketing real-time desk at 303-308-6175 to provide the new tags. Please let me know if there's anything else I need to be aware of.",neutral,0.04000000000000001,0.0,0.1605413556098938,0.2417504241069158
+"abraham5@flash.net; bettynance@dellnet.com
+
+
+HI.  I'm so overwhelmed at the goodness of God.  Know ye not that it's the
+goodness of God that leads a man to repent.  I feel like I just got a new
+boyfri","You go girl, run for the Lord!!!!!!!!!!!!!!!","I'm so thrilled to hear that you're feeling overwhelmed with joy, it sounds really uplifting and I can only imagine how you must feel, being so close to God and feeling His presence in your life.",joy,0.044444444444444446,0.0,0.19890159368515015,0.09118421864695847
+"Rick, FYI.  I am concerned about the expectation from Marketing vs. what we can accomplish
+	before January 1.  Are you OK with the way all the emails are going back and forth?  
+	Would you have some t","I am available at your convenience.  I do think we can accomplish a lot but, like you, am concerned with Marketing's expectations.  I am not sure of where exactly they are pulling their information.
+
+","Chris, 
+I'd be happy to discuss the Marketing expectations and the receivables this morning.  I'll take a look at the attachment and get these written off prior to January 1.  
+Thanks!",joy,0.11594202898550725,0.009457715908176277,0.4158022403717041,0.31076470305296505
+"I reviewed the following deals:
+
+Duferco (closed September, 2001)
+
+A Merger Event would constitute an Event of Default on the part of ENA, if the surviving entity did not assume ENA's obligations, or ",see my addition to the EEX/Swiss Re Transaction,"I have reviewed the deal points you outlined for Duferco and Huntco. It appears that the key consideration for Duferco is that a Merger Event would constitute an Event of Default unless the surviving entity assumes ENA's obligations or its creditworthiness is not materially weaker. I note that there are exceptions for affiliate transactions.
+
+Regarding Huntco, the Inventory Management structure seems to allow for assignment of ENA's rights under certain conditions, including sales to affiliates or successors, without requiring Huntco's consent.
+
+Could you please clarify what specific aspects of these deals you would like me to focus on or if there are any particular concerns you have regarding these arrangements?",neutral,0.032786885245901634,0.0036998575662110225,0.2261923849582672,0.25237532960834785
+"Kingerski, Harry; Mara, Susan; Dasovich, Jeff
+
+
+
+
+
+Much Calif Power Price Gouging Beyond FERC's Reach -ISO    
+Updated: Monday, June 25, 2001 06:59 PM ET   Email this article to a friend! 
+ Printer-fr","Here are the sellers and amounts
+
+
+American Electric Power Service Corp. (AEP </investments/quotes/?symbol®P>, 
+news </investments/news/?symbol®P>, msgs 
+</investments/discuss/?symbol®P>): $22.9 milli","Please note the article from Dow Jones Newswires regarding the California power situation and FERC's authority to address price gouging. The article states that FERC can only order refunds for about a third of the $9 billion California Gov. Gray Davis claims energy companies have overcharged the state. Relevant articles on the topic include:
+
+Dow Jones Newswires, Monday, June 25: Much Calif Power Price Gouging Beyond FERC's Reach -ISO
+LA Times, Wednesday, June 27: California Power Prices Continue to Rise
+SF Chron, Wednesday, June 27: State Seeks to Regain Control of Power Market
+
+Thanks,
+Delaney",neutral,0.048484848484848485,0.004985949859364845,0.3743745982646942,0.22692508833093006
+EPSA had wanted comments by Noon today on the House staff draft on reliability (hence I have copied them on this e-mail).  There has been e-mail traffic between and among many if not all of us as we h,"John --
+
+Thanks for the update.  As long as the FERC is fully in control and the ERO is not a ""self-regulating"" organization, I assume we'd be ok.  The ERO must be fully under the control of FERC.
+
+Ji","I have reviewed the House staff draft on reliability and appreciate the comments and issue spotting provided. The draft does appear to be an improvement over the NERC language, although the extent of the improvement is open to interpretation. I agree that the basis of the House staff draft is still an ERO, which may not be in line with our previous discussions. I would like to continue evaluating this subject and welcome further feedback from the group. Please let me know if there are any additional comments or concerns that need to be addressed.",neutral,0.14814814814814814,0.006819694464260476,0.33330515027046204,0.1671153868294575
+"> From: Phillip_K_Allen@enron.com [mailto:Phillip_K_Allen@enron.com]
+> Sent: Monday, February 07, 2000 5:54 PM
+> To: george.rahal@acnpower.com
+> Subject: Re: W basis quotes
+>
+>
+>
+> George,
+>
+>      Ca","10:27 AM ---------------------------
+
+
+""George Rahal"" <george.rahal@acnpower.com> on 02/07/2000 03:13:58 PM
+
+
+I'll get back to them on this.  I know we have sent financials to Clinton
+Energy...I'll ch","George Rahal
+ACN Power
+713-123-4567 (Phone)
+713-123-4568 (Fax)
+george.rahal@acnpower.com
+
+Phillip,
+
+I will call your credit desk at 713-853-1803 to discuss the financials for ACN Power.  We will get the necessary information to them promptly.
+
+Thank you,
+George Rahal
+Director, Trading
+ACN Power
+Telephone No. 713/123-4567
+FAX No. 713/123-4568
+email: george.rahal@acnpower.com",joy,0.21656050955414013,0.01579661515336563,0.6250305771827698,0.2478271411223845
+"Ryan,
+ 
+Could you please follow up on this a.s.a.p?  I don't think it should wait until Cindy returns to the office.
+ 
+Thank you.
+ 
+Mark
+ 
+ 
+
+
+                                                         ",I would appreciate your looking into this issue.  Thank you.  Jim,"I am pleased to follow up on this matter as requested.  Listed below are the actions I will take to address the situation with Ms. MingchengLian.
+
+Immediately:  I will review the details of Ms. Lian's employment termination and the reasons provided by HR.
+By the end of the day:  I will speak with Mr. Lowell Bezanis, Manager, EGM, to understand his perspective on the situation and determine the best course of action.
+As soon as possible:  I will provide a recommendation on how to proceed with the termination and any necessary next steps.
+
+Please let me know if you have any questions or concerns.  I appreciate your prompt attention to this matter and look forward to resolving it in a timely manner.",joy,0.05970149253731344,0.006840559068859623,0.10078601539134979,0.19338538777083158
+"Reply Message:
+   Reply from 7133540022 is John,are we still on for today,and if we are
+   what time are we meeting. to Text message
+
+   Original Message:
+   John.Griffith@enron.com|RE:  |Lets get tog","Reply Message:
+Reply from 7133540022 is 7pm sounds good!I will give you a call later,have a great day. to Text message
+
+Original Message:
+John.Griffith@enron.com|RE:  |How about 7pm.  Call me this aft","Hello John,
+
+Got your messages, seems like there's been a bit of a mix-up with our plans. You're wondering if we're still on for today, but I think there might have been some miscommunication - I had mentioned getting together tomorrow, the 1st. Either way, it looks like you're going to be busy with your kids tonight since it's Halloween, so maybe we can reschedule for another time? Let me know what you think.
+
+Best,
+Jim Docker",surprise,0.08333333333333333,0.006301928209903302,0.33947688341140747,0.1158554875291884
+"[Fairley, David]  
+
+
+Here are issues which I'm unclear about, all of which impact the drafting of 
+the agreement:
+
+
+1. How are we setting the heat rate?  Do we have the GADS (?)?  Is it a daily 
+avera","Don't understand, please call.
+
+
+
+
+	Kay Mann
+		 
+
+check out q and a #2 below.
+PM ---------------------------
+
+
+Kay Mann
+Heather Kroll/Enron@EnronXGate
+
+
+1.  Need details re item 1  below.  Please sugg","In case you didn't see, I wanted to follow up on the heat rate discussion.  You mentioned that we are tracking heat rates based on actual fuel usage and that a quarterly review will be added to determine if the assumptions are satisfactory.  Can you clarify what you mean by ""within a band of acceptability"" and how that will be defined?  I'd like to make sure I understand the approach before we move forward with drafting the agreement.",surprise,0.13414634146341461,0.0166069769792638,0.4294434189796448,0.1330029494143204
+"Kori,
+
+Please tell me which ones are yours.
+
+Thanks,
+
+Errol
+
+
+
+Please look over this list and get back with Christy.
+
+Thanks
+
+Dear Jeff-
+
+We have the following books appearing on our active list in th","All is ok, but the ng-x- whatever books at the top are not mine.","Hi Errol,
+
+I've reviewed the list and I'm happy to help. I'll go through the books and get back with Christy by Monday, October 22. Thanks for reaching out!
+
+Have a great day!!
+Kori
+xt 58146
+
+Risk Analytics",joy,0.07142857142857142,0.01004682452544607,0.27648231387138367,0.21678515896201134
+"I think we have to be there at 2:00. But I was thinking about leaving early to go shopping or eat or something. 
+
+
+i think so, what time are you supposed to go
+
+
+It's about your benefits and crap like",let me know if you want company,"I think we do have to be at the meeting at 2:00, and it's about our benefits and some forms we need to fill out. I'm not really looking forward to it either, but it's probably a good idea to go so we don't miss any important information. I didn't get a packet of stuff to fill out, so maybe we'll get that at the meeting. Anyway, I hope you're having a good day despite the ugly weather.",anger,0.02150537634408602,0.0,0.16952469944953918,0.19879539404064417
+"G,
+
+The wife and I haven't had a Friday to ourselves in a while. Come into town
+Saturday morning and we'll tear the town up Sat. night.
+
+GT
+Newlywed
+
+
+
+Hey GT,  When are you coming to H-town?
+
+
+******","No problem,  I thought it was a day game when said I would come in on Friday.  Enjoy your Fri.","Hello GT,
+
+Got your message, appreciate the invite. Unfortunately, I won't be able to make it to town on Saturday. Will be in touch soon to catch up.
+
+Best Wishes,
+G",neutral,0.11538461538461538,0.013530357270081759,0.5046921372413635,0.12278119995769682
+"Just sold 10,000 MMBtu per day at Dawn to MidAmerican Energy Company at $2.47 for March.  My contact at MidAmerican is Dave Evans (515-281-2698).  Dave said he was using Apr Nymx + $.05 to calculate h",Per my discussion with Dave Evans - MidAmerican agreed to pay ENA for this gas and will not net this deal with any other deal.  We also discussed doing this deal under a GISB agreement but if we have ,"Robin,
+
+I have updated my records to reflect the sale of 10,000 MMBtu per day at Dawn to MidAmerican Energy Company at $2.47 for March.  I will note that Dave Evans is the contact at MidAmerican and that he used Apr Nymex + $.05 to calculate the price.
+
+Please let me know if there are any further developments with the other companies, including Reliant Energy Services Inc., Enbridge Gas Services Inc., and CMS Marketing, Services and Trading Company.  I will be available if you need any assistance with these prospects.
+
+Thanks for the update.
+
+Bob",neutral,0.13541666666666666,0.013961821880190796,0.44840577244758606,0.2903656242918727
+"Are we gonna drink beer? I'm not really a beer drinker.
+
+
+I never knew your fantasies...
+
+
+oh, oh and the makeup and wig too!
+
+
+maybe after the game.
+
+
+no, you are wearing a skirt, like me!
+
+
+I'm wear",Do you want to drink beer?  I'll work on sneaking a bottle of Opus in otherwise.,"Thanks for writing back. I'm a bit surprised by the conversation - it seems like we're discussing a few different things, including a baseball game and getting dressed up. Can you clarify what's going on and what you're planning? I'm interested in the game, but I want to make sure I understand what's happening. Let me know and I'll do my best to keep up.",surprise,0.11363636363636363,0.013918966428888192,0.18723374605178833,0.1258415580377914
+"Chris:
+
+Nice talking to you.  I hope we can get some things going.  Please don't
+hestiate to call if you need something.  I'll look for that GISB.
+
+Best Regards
+
+Michael McCall
+Vice President
+Sempra E","I would like to set up a GISB agreement to trade with Sempra.  Could you send me one to send to Sempra please?
+
+Thanks","Nice talking to you as well, Michael. I'm looking forward to moving things forward and appreciate your offer to be available if I need anything. I'll be in touch soon regarding the GISB.
+
+Best Regards,
+Chris",joy,0.12903225806451615,0.011942944987549081,0.5385050773620605,0.24387522509976015
+"Some things to be ready for:
+Please forward to john if appropriate.
+
+1. Buyer will likely require netco to use their form of isda and related contracts.  We won't know winner and form of contract unti","4 days is long enough.
+I'll wait to hear from Carol but I believe we are ok.
+It was sold - not sure on closing - you need to email rob milnthorp","Jeff,
+
+I appreciate you bringing these points to my attention. The requirement to use the buyer's form of ISDA and related contracts is not entirely unexpected, but the potential timeline is a bit tighter than I had anticipated. Regarding the 4 or 5-day window for platform changes for EoL and related systems, I think it's going to be a challenge, but I'd like to discuss this further with the team to determine if it's feasible.
+
+The DIP documents restriction on new trades is a surprise, and I'm glad St. Clair is looking into this for clarification. I'd like to get a better understanding of what this means for our operations.
+
+Lastly, the Alberta PPA sale and potential access to those funds is an interesting development. Depending on the Canada bankruptcy ruling, this could be a significant opportunity for Newco. I agree that further investigation is needed to determine the potential impact.
+
+Please keep me updated on any new information you receive, and let's discuss these points further as needed.
+
+Regards,
+Jon",surprise,0.09523809523809525,0.003689398930617649,0.3019039034843445,0.24722077795082614
+"Julie,
+
+There are many employees in London? who  would be interested.
+You can send? an inquiry to Steve  Leppard.
+
+I had a presentation last night
+to GARP in Houston and did  a commercial for the book","Julie,
+
+I am like the godfather.  I shall ask you to return the favor
+one day.
+
+The address is:  steven.leppard@enron.com 
+
+
+Vince
+
+
+
+
+
+""Julie"" <julie@lacimagroup.com> on 01/31/2001 11:53:05 AM
+Please","Hi Vince,
+
+Thanks for letting me know about the potential interest in London and for suggesting I reach out to Steve Leppard - I'll definitely send him an inquiry. Congratulations on the presentation to GARP in Houston, and I'm glad to hear the commercial for the book went well! You certainly deserve to be on commission after all your efforts.
+
+Looking forward to hearing more about your progress.
+
+Best,
+Julie",joy,0.12738853503184713,0.008076737115299418,0.37801292538642883,0.25952559246306683
+"I wasnt accusing you I was just stating a fact
+
+
+i can't tell because then you would acuse them of staring at you too.  
+
+
+no I dont know how it works, and who told you
+
+
+don't you have messenger
+
+
+
+n","then i guess it is a fact that a male was staring at you.  
+
+
+
+i am laughing so hard!!!! :)","I'm trying not to make a big deal out of this, but it's pretty obvious that we've got some issues to work through, you need to calm down and let's talk about what's really going on here.",anger,0.13114754098360656,0.0092829373058755,0.07986736297607422,0.1380355223082006
+"Importance:	High
+
+Chris,
+
+I've reviewed the DLK description you sent me and have revised it to clear up confusion over the meaning of EXW in the Delivery Terms section.  The elaboration of the Incoter","Steve,
+
+This description works fine for me as well.  Thanks for all your help with the lumber and DLK.
+
+Mark,
+
+Please approve the product type when you have a chance today.
+
+Thanks,
+
+CW","I appreciate the update; the change from EXW to FCA makes sense given the load out responsibility.  I'd like to review the full revised DLK description to ensure I understand all the changes.  Can you please send over the clean version you mentioned.  Also, I think we should touch base with Gerald on this to make sure we're all on the same page regarding the delivery terms.",surprise,0.1176470588235294,0.007419728056146471,0.37447667121887207,0.23586865497836426
+"Zimin:
+
+We have migrated your extension to the Ostrip model for Larry, with the Vega1 and Vega2 additions,
+to the production PortCalc.
+
+However, the Ostrip2 model is a lot slower than the Ostrip model","The Gas Daily ""Y"" calc. is slow because of the new Ostrip2 model from Research that Larry requested.
+
+George Huan and Luchas Johnson were informed at the time we tested the new model, and agreed to
+ha","Jeremy, a couple things about the Ostrip2 model. 
+
+1. I appreciate you getting it out to production so quickly, I know Larry was eager to get started with it.
+
+2. Regarding the speed, have you considered caching the results of the additional Ostrip model calls, so they don't have to be recalculated every time Vega1 and Vega2 are computed?
+
+3. I'll take a closer look at the changes I made to OSTRIP and see if there's anything we can tweak to improve performance. 
+
+Thanks,
+Zimin",joy,0.16867469879518074,0.03202119067544848,0.5117741823196411,0.025494642353518622
+"As per our discussion, the first step was to identify the participants in the retention program. The next step is to build the business case for why these employees are critical and irreplaceable to y","Rick, 
+
+We are still going to need the business rationale for each employee placed on a retention or milestone program. This information will be required by the creditors. Please let me know if I can ","Ben/Kay,
+
+As per our discussion, we have identified the participants in the retention program. The selected employees are critical to our business unit due to their unique skills and expertise, which would be difficult to replicate with new hires. 
+
+Our business unit has a limited number of people supporting a critical area, and the loss of these employees would significantly impact our ability to maintain and increase the value of the estate. The employees were recommended for the retention program because they possess specialized knowledge and skills that are essential to our operations.
+
+We believe it would be challenging to train someone else to perform similar functions due to the complexity and nuance of their roles. Please let me know if you require any additional information.
+
+Regards
+Delainey",neutral,0.18823529411764706,0.03653151207723794,0.5663123726844788,0.1338314302265644
+"With the amount of activity this weekend, our DBA group is facing the prospect of working all night this Friday to meet a Saturday 12:00 noon deadline to begin IT testing of the Estate production envi","Kathy / Dianne, 
+
+Can we be out of EnPower any earlier than 5:00pm (our time) on Friday?
+
+Richard","All,
+
+We've reviewed the request to move the outage start time forward and unfortunately, it's not feasible to start earlier than 6:00pm on Friday. The application team and users volunteering for weekend testing are still on track to begin testing at 12:00 noon on Saturday.
+
+Best regards,
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com",joy,0.13793103448275862,0.012681557814937672,0.4833911657333374,0.16216396614909173
+"> Hey Dad,
+>
+> Did you talk to the better half?  I was thinking Trulucks but if you can't
+> attend I understand.
+>
+> Let me know,
+>
+> Eric
+>","7:00 preferably
+
+
+
+
+""Larry W. Bass"" <lwbthemarine@bigplanet.com> on 03/07/2001 10:58:45 AM
+
+
+What time you have in mind, Son?","That sounds like a good idea.  I did talk to your mom, but I'm not sure what's going on with Trulucks, are we planning something?",surprise,0.03921568627450981,0.010825057921671676,0.12607525289058685,0.11730696792448206
+"Jeff,
+
+A 10 year fixed price indication at the PG&E City Gate out of Jan. 02 is
+approximately $3.32.  I hope this is helpful.  Let me know how I can help
+facilitate the blend with Merced.
+
+Let me know","Kim,
+
+Thanks for you quick response.  I hope to bring closure to the other gas
+deal next week.  Have a good weekend.
+
+Jeff","Kim,
+
+Thanks for getting back to me with the 10-year fixed price indication at the PG&E City Gate - $3.32 is a helpful benchmark for our discussions with Merced. I appreciate your willingness to facilitate the blend and will be in touch soon to discuss further.
+
+Also, thanks for the heads up on gas prices moving up - we're still evaluating our options and I'll keep you posted on our thoughts regarding the blend/extend versus an outright swap.
+
+Best,
+Jeff",joy,0.16822429906542055,0.02244909417879491,0.4301714301109314,0.23902706056833267
+"Jim, further tmy previous emails.We wouild also request that you waive the for the other Australian incorporated companies so meetings of the Directors of both these companies may also be held  in eit","David, I have a confirmation that my fax has been received by your machine. Jim","NOTICE OF WAIVER OF REQUIREMENT TO GIVE NOTICE
+
+Please be advised that I, James Vinson Derrick Jnr, being a director of both Enron Australia Pty Ltd and Enron Australia Energy Pty Ltd, hereby waive the requirement to give at least 2 Business Days notice of every Directors' meeting, as per Article 22.4(a) of the Constitution of each company.
+
+As requested, I am signing and returning this email to confirm my waiver, and I appreciate your assistance in this matter.
+
+Signed,
+James Vinson Derrick Jnr
+
+Faxing back to 612 9229 2350 as requested.",joy,0.09174311926605504,0.005417978280371682,0.11367518454790115,0.3145338346560796
+"ON  
+
+Do you still have a job??
+
+Chris McNeillie
+Manager  - Investment Operations
+BellSouth Trust Finance & Compliance","Unfortunately yes.  The traders and finance folks were kept on to perform unwind and liquidation functions.  The trading group, the group I am in, is really the only group with value besides the piple",Yes.  What makes you ask?,surprise,0.043478260869565216,0.0,0.11469998955726624,0.06499414057715942
+"Tamara
+
+
+Ken Smith just called my attention to the following.  See this link for all 
+formerly censored language from the DWR contracts:
+
+http://www.sco.ca.gov/power_page/contract_info.htm
+
+Also, see ","It's worth going to this site just to ""flip the switch"" and see the redacted 
+portions appear before your very eyes!","I've taken a look at the link provided by Ken Smith, which details the formerly censored language from the DWR contracts. The summary link also provides a helpful overview of the situation. Regarding the article by John Howard in The Orange County Register, I found it interesting that Controller Kathleen Connell's analysis puts the per-megawatt average at $170, which is significantly higher than the estimate provided by Gov. Gray Davis' administration. Could you provide more context or information about what this discrepancy might mean for our current situation?",surprise,0.07079646017699115,0.0049521388837111555,0.09773150831460953,0.18295911042085394
+"project in florida
+
+Herman,
+
+please see attached for your comments and approval.  Does this fit the bill?
+
+ << File: FPL Construction Letter Agreement - Midway Phase 1-a.doc >>","Congrats!  I sent this on to the lawyer for Global Finance (TurboPark team), 
+also, as part of SOP. 
+
+ckm
+AM ---------------------------
+
+a project in florida
+
+Fits the bill.","Herman,
+
+I just received the attached FPL Construction Letter Agreement for the Midway Phase 1-a project in Florida. I wasn't expecting this, could you please provide some context or clarification on what you're looking for me to review and approve? I'd like to make sure I understand the project requirements before providing my comments.
+
+Thanks,
+Herman",surprise,0.18390804597701152,0.016466899178219575,0.3947155475616455,0.2443852386091866
+"Importance:	High
+
+Tim,  we need to put this info together asap.  See me-  MK
+
+Importance:	High
+
+Mary Kay, Ray and Rob:  Can you 3 help her out on 1 & 2?
+Tracy:   Please handle 3.
+
+
+Importance:	High
+
+W","Gay, In response to question No. 1 for NNG and TW, please see the following:
+
+							NNG					TW
+
+	Return on Equity				12.27%					11.50%
+
+	Capitalization Structure		Debt: 41.57%; Equity: 58.43%		Debt: ","Gay, I've forwarded your questions to Mary Kay, Ray, and Rob to handle questions 1 and 2, and Tracy will handle question 3. We will work on getting the information to you as soon as possible, hopefully this afternoon.",neutral,0.13793103448275862,0.0059994106484571015,0.12627433240413666,0.13861262262798846
+"Will,
+
+Please forward this fix list  to Cara,
+
+Here are the following fixes we released into Stage and Production today.
+
+
+
+Good Afternoon,
+
+Here is my Laundry list for today:
+
+My saved sheet does not","New versions of Pre-Schedule and Path Confirmation have been released.
+
+Regards,
+Will","Cara, 
+
+I've been asked to forward the following fix list to you. Could you please clarify or confirm if the fixes listed below, which were released into Stage and Production today, address the issues you've been experiencing?
+
+Here is the list of fixes:
+
+My saved sheet does not save all of my criteria selections in build route.  When I re-open, I have to select the day of week mask filtering and report changes again.  It is defaulted to checked in the new sheet, but erases upon saving and reopening.
+Fixed - Saved sheet will save all the selection criteria.
+
+I also do not see where to find the changes to existing deals that I want to see reported.  How do I get to those?  In the original build route, it was a second tab in the excel sheet.  
+You can see deal changes in Log tab, next to Route Data tab.
+
+Routing does not show an OK on rows with the sched term of ""BOM"",""""
+ 
+
+Please let me know if you have any questions or need further assistance.",surprise,0.031088082901554404,0.0029098188690760522,0.3708115220069885,0.17001019045710564
+"Received written response from CP claiming the it has no payment obligations under the ISDA because of our Bankruptcy.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX ",This first one to raise this issue?,"At your request, I have reviewed the written response from CP.  Please note that we will need to discuss this matter further to determine the appropriate course of action regarding the claimed payment obligations under the ISDA.  I will set up a conference call with the necessary parties to review CP's position and our options for response.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+713-853-5620 (phone)
+713-646-3490 (fax)
+sara.shackleton@enron.com",neutral,0.0449438202247191,0.005183316987044375,0.0896906927227974,0.38968941215060504
+"cfair@worldnet.att.net
+
+
+Hello Team - the only thing I still need are the plots
+
+Chris - do you have these?
+
+Otherwise, everything is printed/done.
+
+Kimberly Kupiecki
+Director
+A&R Partners
+kkupiecki@a","Here are the plots for the
+cost per capita - exhibit d chart
+tax revenue - exhibit c chart
+
+and the write up for cash flow","Kimberly,
+
+I have the plots you requested. I will send them over to you shortly. Please let me know if there's anything else I can assist you with.
+
+Thanks,
+Chris Fair
+cfair@worldnet.att.net",neutral,0.06666666666666667,0.019314790482827207,0.4041369557380676,0.11110584337028484
+"AM ---------------------------
+
+
+ (Embedded     Enron North America Corp.
+ image moved
+ to file:      From:  Dan J Hyvl
+ pic10299.pcx) 02/29/2000 08:34 AM
+
+
+
+
+
+
+
+
+AM ---------------------------
+
+
+ (Em","Dan,
+It would probably be better to date the mortgage when signed.
+Dan Bump and I talked about the date and it seems that the date here is used
+as an identifier of the Enron mortgage.  If it only iden","Dan,
+
+I have received the revised lien subordination form and am reviewing it now. I will verify the mortgage date and property description to ensure they match the Enron mortgage document.
+
+Thanks,
+Doug",neutral,0.17886178861788615,0.008558489756770272,0.6435631513595581,0.24936682653302947
+"I just got an out of the office resopnse from Susan.  Will you please begin the process?  Please let me know if there is anything you need from me.  Thanks
+
+DG
+
+
+Susan,
+I need to set up some books for","Nevermind.  We are just going to use an existing book.  Thanks.
+
+DG","I'd be happy to get started on setting up those books for the Estate.  I'll review Ed McMichael's requests and let you know if I need anything from you.  Thanks for letting me know to move forward, I'll get this done as soon as possible.  G$",joy,0.0967741935483871,0.0065056119086392495,0.5438372492790222,0.16672740569683137
+"Michael Moran, currently Managing Director and General Counsel for ETS, has decided to retire after a distinguished 27-year career with Enron.   Mike has been a conscience and a statesman of our organ","Thanks Mike!  I'll miss it but I suspect I'll get back a lot to bother you guys!  df
+
+
+
+
+
+Drew -  C O N G R A T U L A T I O N S !!!!!!!   You will do a great job!!!!!   We will miss you here in Omaha!",Congratulations Drew! We're thrilled to have you on board and look forward to seeing you in Houston. Best of luck in your new role!,joy,0.10666666666666667,0.005360835561261692,0.5351648330688477,0.15288796530415613
+"I saw him this morn, and asked if he called you.  call him tomorrow or
+thurs, and i'll follow up......
+
+
+
+
+Nathaniel Jeppson <Njeppson@ALLENCO.COM> on 01/23/2001 11:35:26 AM
+
+
+
+Jeff,
+Congratulations o","Hi, thanks for the update.  Per was in Houston last week,  and I've asked him 
+to get with you soon.  Please call him (he should be expecting your call) at 
+our office in NY at.   212-702-3910.  Would","Great to hear about Halley and Michael's show, and thanks for the feedback on the earnings release.  I'll give Jeff a call tomorrow or Thursday, and I appreciate your offer to follow up.  Have a great day, and I'll talk to you soon.",joy,0.1527777777777778,0.01637366647395458,0.35394877195358276,0.2143561180967551
+"Have not heard anything, and I've haven't had a chance to get back with her.  Since I didn't talk to her until late Monday, I didn't really expect to hear from her yesterday anyway.  I will follow up ","Becky,
+
+Have you heard anything yet from Questar?  Now we also need data for May 24 through June 1st because their site did not report all week.  Should I give Lori a call again?
+
+Mat","Thought you might be wondering what's going on with Questar, so I figured I'd fill you in.  I haven't heard back from Lori Creer yet, but like you said, I didn't expect to hear from her that quickly anyway.  I'll definitely follow up and see what's going on with those historicals we requested. 
+
+Regarding the payment, my RC number is 1234, but if it's easier, Tara can probably take care of it for us.  And yeah, I think I might have accidentally sent the message before I finished it - you're right, it does look like the last sentence got cut off.  You're correct though, I was going to say that Lori would be our contact while I'm out. 
+
+Let me know if you have any other questions or if there's anything else I can help with.",surprise,0.0879120879120879,0.004335588480383075,0.5923076272010803,0.17609536461532116
+"mike:
+just want to confirm you received my money and forms.
+also, checking to see if i am set up to sell naked calls on ENE.  may be
+looking to do something this week.  probably 100-200 contracts.
+joh","Mike:
+Please resend the forms needed although I may have sent the necessary docs 
+with the courier that delivered the check.  Do not believe we've seen the 
+worst yet.
+
+Will not be looking to put more","John,
+I have received your money and forms. Regarding selling naked calls on ENE, I will check on the status of your account setup. Please call me at (713)853-6895 to discuss further, as I do not accept orders or instructions via email. 
+
+Regards,
+Debra Perlingiere
+Enron North America Corp.
+Legal Department
+1400 Smith Street, EB 3885
+Houston, Texas 77002
+dperlin@enron.com
+Phone 713-853-7658
+Fax  713-646-3490",neutral,0.10909090909090909,0.027682371061614527,0.26889798045158386,0.23666638310533017
+"George Grau (E-mail); Jay Martin (E-mail); Jim Bailey (E-mail); Jim
+Vance (E-mail); Kevin Ashley (E-mail); Leanne Cantrell (E-mail); Lew
+Scott (E-mail); Mike Bowman (E-mail); Steve Bohnet (E-mail); Ti","10:15 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	
+
+Lombardi/NA/Enron@Enron, Bryan Hull/HOU/ECT@ECT, Eric Bass/HOU/ECT@ECT, 
+Patrick Ryder/NA/Enron@Enron, Denver Plachy/NA/Enron@E","George Grau (E-mail); Jay Martin (E-mail); Jim Bailey (E-mail); Jim Vance (E-mail); Kevin Ashley (E-mail); Leanne Cantrell (E-mail); Lew Scott (E-mail); Mike Bowman (E-mail); Steve Bohnet (E-mail); Tim Walker (E-mail); Todd Burkes (E-mail)
+
+From: Barbara Meyer 
+To: Lisa LaHoste; Bob Murphy; Bob Byars
+Subject: Re: Fwd: Picture worth a thousand words
+
+Lisa, 
+
+Thank you for forwarding the picture. I have received it and will review it accordingly. 
+
+Best regards,
+Barbara Meyer",neutral,0.012121212121212121,0.0,0.2540048062801361,0.16533606621221855
+"> From: 	Schrab, Heidi
+> Sent:	Wednesday, January 09, 2002 9:22 AM
+> To:	'rms@ercot.com'; 'set@ercot.com'; 'testplan@ercot.com'
+> Cc:	'Patricia Dolese'; 'Shawnee Claiborn-pinto'; 'Corona, Connie';
+> '","The workshop this Thursday has been cancelled due to scheduling
+conflicts with the ERCOT workshop.  It will be rescheduled for the week
+of 1/28-2/1, notification of the exact time/place will be sent o","Heidi - 
+
+We will send a representative to the Notifications Postcard Language workshop on January 17th.  Please let us know if there is any specific information we need to review prior to the meeting.  We will RSVP to you and Kyle by COB Tuesday as requested.
+
+Thanks,
+[rms@ercot.com]",neutral,0.12903225806451613,0.010872891701546174,0.3614741563796997,0.21044032275676727
+"deal 309706b
+We show a fee of .0075","Broker is right - deal has been changed to .015 broker fee.
+
+
+
+
+Evelyn Metoyer@ENRON
+
+
+
+Kate can you check this fee with Mike Swerzbin for deal 514296.
+Amerex says Mike agreed to $.015 however, Enpowe","I've checked on deal 309706b, the fee of .0075 is correct.",neutral,0.1038961038961039,0.0004503389287050872,0.671181857585907,0.3120782146496432
+">
+> You are the one!  I hope everything works out, keep me posted and let me
+> know if there's anything I can do to help!
+>
+>","Do you happen to know Gretchen Jennings?  How long do you suggest I wait to
+call her?  I don't believe in waiting too long.","I'm really grateful for your support, it means a lot to me that you're rooting for everything to work out, I'll definitely keep you updated and appreciate your offer to help!",joy,0.13559322033898305,0.011908226236406779,0.19337044656276703,0.13831647516218656
+Chris and I would like to take this opportunity to update everyone on what has been happening on the floor(s) during the last couple of weeks and what is likely to transpire in the weeks to come.  I'd,"Just so there's no confusion: I, too, have accepted a position with UBS Warburg to be a part of its regulatory affairs team.
+
+Alan Comnes","I can sense the weight of these past couple of weeks in your email, and I appreciate your candor. It's clear that this has been a challenging time for everyone, and I'm grateful that you're taking a moment to update us on the developments. I'm looking forward to hearing more about the plans for the UBS Warburg team, the expectations for those continuing with Enron, and the logistics of the physical separation. Please take your time, and let's discuss the details when you're ready.",sadness,0.10344827586206898,0.011036842510753852,0.4991888701915741,0.2496437467634678
+"Hi Michelle! See my note to Janet below... could I have this guy call you, or is there someone in your group that he could call? I greatly appreciate it!
+
+Missy
+
+
+Michelle Cash, a lawyer in our group,",I would be happy to talk with him.  Michelle,"Hi Missy, 
+
+I'd be happy to chat with the recent law school grad about what it's like to be a corporate lawyer at Enron.  Alternatively, if my schedule gets busy, Janet is also a great resource - she's been around here for a while and has a good sense of our department's dynamics.  Either way, I'm sure we can give him some valuable insight into our day-to-day activities.  Just have him give me a call and we'll set something up.
+
+Best,
+Michelle",joy,0.14285714285714285,0.018000097528797866,0.31013548374176025,0.19432965764089635
+"Let's put a C Note on the UT Colorado game straight up.
+
+Your Texas Idol",don't be fucking stupid.  i wouldn't do it straight up when i could get points.,I like that bet.  the UT Colorado game should be a good one.  Straight up is the way to go.,neutral,0.16216216216216214,0.01550550784373247,0.14949840307235718,0.114637357595546
+"you can write a book with your ""inside view""!! 
+How has Enron achieved success
+in the changing market landscape? 
+Enron's Secrets Revealed 
+Global Change Associates is pleased to announce the publicat","Should we buy a copy?
+ 
+       Apparently this is quite detailed on how to push deals through the system.","I have to say, I'm a bit surprised by the content of your email - a book about Enron's secrets revealed? Can you provide more context or information about this publication, ""Enron 2001: An Inside View""? I'd love to understand what this is all about and what kind of ""inside view"" it's supposed to offer.",surprise,0.10526315789473684,0.014881743436408204,0.2183474898338318,0.25970670706980553
+"Attached is the production report.
+We are still having high line pressures.
+I will call you after I speak with Wildhorse this morning.
+Dan
+
+ - SASEP30-2000.xls","I would call Kent and ask about this.  I would also remind him about our 
+request for the pressure data in the September 14 letter and their 
+obligations to keep pressures at the average pressure for ","Received the production report, SASEP30-2000.xls. I'll be available for your call after you speak with Wildhorse this morning to discuss the high line pressures.",neutral,0.10084033613445377,0.0011078338767667967,0.49185141921043396,0.1621483793973716
+"Thanks for meeting with me this afternoon. Attached is my presentation for your files (the notes form includes the text).  Please contact me if you have any questions or comments - x5-2431.
+
+Regards,
+","FYI, Maggy's presentation to the commercial folks on trade issues.  -- Lisa","Maggy,
+
+I'm very happy we had a chance to meet this afternoon. I appreciate you sharing your presentation with me, and I'll review the notes carefully. Please don't hesitate to reach out if you need anything from my end. I'll be in touch if I have any questions or comments.
+
+Best regards,",joy,0.08823529411764706,0.007724551620034282,0.331148236989975,0.173821953494849
+"Gerald, this is just to follow up on the voicemail message I left for you
+this afternoon.  Can you please provide me with contact information for reps
+from both Louisiana Resources and Bridgeline.  Th","Eric,  Texaco Exploration and Production, Inc. owns the other 60%.  The LP is governed by a management committee with two member from Enron and two from Texaco.
+
+I can be your contact for Louisiana Re","Thanks for following up on this.  I have the contact information for the reps from Louisiana Resources and Bridgeline, and I'd be happy to provide it to you so we can move forward with the transfer of control applications.  For Louisiana Resources, the rep is John Smith, and his contact info is (555) 123-4567.  For Bridgeline, the rep is Jane Doe, and her contact info is (555) 901-2345.  Please let me know if this is what you needed, and if there's anything else I can do to help.",joy,0.1754385964912281,0.018749290211828425,0.6304329037666321,0.23092798743164167
+"> From:  Dan Sheeran
+> Sent: Tuesday, September 05, 2000 3:30 PM
+> To: Wanda Barquero; Gail Hawkins
+> Subject: FW: ppt for TW
+>
+>
+>
+> From:  Dan Sheeran
+> Sent: Tuesday, September 05, 2000 3:57 PM
+> T","Attached is a power point presention on nCUBE.  Talk to you soon.
+
+Received: from 10.25.2.11 (KULANTS2 [10.25.2.11]) by kulants2.sunsetmgt.com 
+with SMTP (Microsoft Exchange Internet Mail Service Vers","I saw your email about the ppt for TW, thanks for sending it over.",neutral,0.0,0.0,0.3286905884742737,0.17251883056014777
+"> What are you doing for dinner tomorrow?  Would you like to meet up with
+> Shanna and I somewhere?
+>
+> Let me know.
+>
+> -E
+>","Damn it all to hell!
+
+What are you doing with my inheritance?  We enjoyed the dinner as well.  We 
+are available whenever you would like to join us.  We should do it at least 
+bi-weekly.
+Work is good ","I wasn't expecting to hear from you about dinner plans for tomorrow.  What did you have in mind?  I'd love to catch up with you and Shanna, though.  Are you thinking of trying out a new restaurant or something?",surprise,0.14814814814814817,0.013766072414506513,0.548127293586731,0.21162708678415842
+"Carol:  Thanks for sending me your legal analysis regarding the
+cross-netting of products and entities.  Mirant will work diligently to
+review and digest the analysis.  I will call you back once we co","Carol St. Clair
+EB 4539
+713-853-3989 (phone)
+713-646-8537 (fax)
+281-382-1943 (cell phone)
+8774545506 (pager)
+281-890-8862 (home fax)
+carol.st.clair@enron.com","Hello Carol,
+
+Thanks for your prompt response and for letting me know that Mirant will be reviewing the analysis I sent over. I appreciate your diligence and look forward to speaking with you once you've had a chance to digest the material.
+
+Best Wishes,
+Jim Docker",joy,0.025974025974025972,0.0,0.16593268513679504,0.1510152089453879
+"FYI Only
+
+Attached is a copy of the Gas Logistics presentation that I gave at Phil Lowry's operations conference this morning.","Ava, would you please print this presentation in color for me.  Thanks. Lynn",Thanks for sharing the Gas Logistics presentation.,neutral,0.1,0.013732428802850668,0.2583913207054138,0.19686159660870378
+"Mark is driving. Good. I need to hitch a ride on that bus also.
+
+siva66@mail.ev1.net; Rs1119@aol.com; Dutch.Quigley@enron.com;
+john_riches@msn.com; jramirez@othon.com; bwdunlavy@yahoo.com
+
+Bitching is",can he swing through downtown houston on his way to kingwood from tomball,"I see you're getting us pumped up for golf. I've looked up some sports bars near Texarkana where we can catch the NFL action. As for the tee time, I've got it covered. Let's finalize the departure time - 4 am should give us enough time to make it to the border. Looking forward to it.",anger,0.05555555555555555,0.006558171784064979,0.23981428146362305,0.18342301547527312
+"Importance:	High
+
+Please mark your calendars for Monday, October 15 from 3:30 to 4:30 p.m. Central for the below-mentioned meeting.  It will be held in the 50M Dining Room.  Look forward to seeing you",Please print and store for next week's calendar items,"Dear All,
+
+I've marked my calendar for the meeting on Monday, October 15 from 3:30 to 4:30 p.m. Central in the 50M Dining Room. I'm looking forward to seeing you all there and discussing the subcommittee goals.
+
+Thanks for pulling everyone together for this final meeting. If you have any questions or need anything from me beforehand, please don't hesitate to reach out.
+
+All the best,
+Lisa",joy,0.048192771084337345,0.006239222724570976,0.2914385497570038,0.23435290909505316
+"I THINK IF YOU TAKE A LOOK AT THESE DOCS YOU'LL  SEE WHERE THE PROBLEM IS.
+THEWAXOH'S BID APPEARS AT 2236HRS FOR 60.00 MY BID APPEARS  ABOVE HIS AT  1647 HRS FOR 61.00 NOR 16.00 AS SEEN ON THE ACTUAL ","This is an issue you need to resolve with EBay.  I was more than willing to work out a negotiated payment with you since I was willing to take your word you made a mistake, but you have been very rude","Dear Laurinh,
+
+I can sense your frustration with the bidding issue on eBay, and I apologize for any inconvenience this has caused you. It's understandable to feel that way, especially when things don't seem to be going as expected.
+
+Regarding the problem you've pointed out, I'll take a closer look at the bid history document you've attached. It appears that there might be a discrepancy with the bids placed by you and TheWaxoh. I'll investigate this further to determine what might have caused the issue.
+
+In the meantime, I appreciate you bringing this to my attention, and I'll do my best to resolve the matter as soon as possible. If you have any further questions or concerns, please don't hesitate to reach out.
+
+Best regards,
+Laurinh",sadness,0.14364640883977903,0.011505939644792842,0.6407068967819214,0.1281394801017913
+"> From: Agostini, Marco
+> Sent: 05 June 2000 10:28
+> To: Turner, Bret
+> Subject: FW: Check your status out !
+>
+>
+>
+> From: Deacon, Sean
+> Sent: 05 June 2000 08:12
+> To: Agostini, Marco; Peacock, Georg","06:03 PM ---------------------------
+
+
+""Turner, Bret"" <bret.turner@csfb.com> on 07/06/2000 10:20:06 AM
+<aschott1976@cs.com>, ""Bert Turner (E-mail)"" <bturner@ssoe.com>, ""Brandon 
+Cambre (E-mail)"" <bcam","Marco,
+
+I have received your forwarded message from Sean Deacon. However, it appears that the content of the message is incomplete or corrupted, as indicated by the ""Corruptt.exe"" attachment. Could you please provide more context or clarify the purpose of the message?
+
+This message is for the named person's use only.  It may contain confidential, proprietary or legally privileged information.  No confidentiality or privilege is waived or lost by any mistransmission. If you receive this message in error, please immediately delete it and all copies of it from your system, destroy any hard copies of it and notify the sender.  You must not, directly or indirectly, use, disclose, distribute, print, or copy any part of this message if you are not the intended recipient. CREDIT SUISSE GROUP and each of its subsidiaries each reserve the right to monitor all e-mail communications through its networks.",neutral,0.018018018018018018,0.0,0.18820083141326904,0.08272034348919988
+"Please remember to fill out the status sheets of the curves which you have completed.  This can be found at o:\common\curve validation\estate reporting\gas\progress summary.
+
+Thanks,
+
+Kathy","Since the 'Progress Summary' worksheets are blank for all regions, I'm assuming that no curves have been validated for any dates at close-of-business today (2/18/02).
+
+The reason I'm confirming this i","Thanks Kathy, I'll make sure to fill out the status sheets for the curves I've completed and save them to the progress summary folder. I appreciate the reminder.
+
+Regards,
+Ed",joy,0.13559322033898305,0.00337516811343598,0.6949657201766968,0.15729886612526195
+"Hey Se?or Papa! 
+I have a business trip to San Diego and I think they bought me the airline ticket via Houston.  I will pass by Houston on June 9th.  are you going to be in town?????????? I'd love to ",We will be here. How long will you be in Houston???,"Actually, that's a surprise, I hadn't heard about your trip to San Diego. Actually, I will be in town on June 9th, so we should definitely catch up, and I can introduce you to Cameron and Vickie. What time are you arriving in Houston, and how long will you be laying over?",surprise,0.21538461538461537,0.05729142295018928,0.6297158002853394,0.07023002160713077
+"sounds like it was a false tip!  
+
+
+Dear Ms DSL:
+
+Looks like no DWR meeting this week.  Thanks for the tip.
+
+Best,
+Jeff","Oh, they're trying alright...but we have conflict with the consultant they've hired.  I'll fill you in another time.  (DWR is radioactive, though, and we shouldn't be doing any deals with them right n","Dear Jeff,
+
+Good Morning.  I'm glad we could rule out the DWR meeting for this week, thanks for letting me know.  I appreciate your time and look forward to hearing from you soon.
+
+Best,
+Aiysha Billings
+Alliance Energy Services
+502-214-6364",joy,0.12345679012345678,0.010342746230056077,0.6126173138618469,0.304755586056182
+"Jennifer--info for your matrix on California
+
+
+
+
+
+
+
+Barry, et al:
+
+FYI.  Some initial info I got from our outside council regarding utility 
+authority to engage in financial risk management tools.  Mo","Jeff:
+
+This info. on CA is very helpful to a project I am working on.  Please 
+forward to me additional info. you get on hedging in CA. Thanks!
+
+Hope all is well with you, Jennifer","We appreciate the initial information from outside counsel regarding utility authority to engage in financial risk management tools.  Please proceed with gathering additional information as outlined, and we will review and provide comments as necessary.  We will also forward this information to other relevant parties.",neutral,0.1,0.010778654685071103,0.21540144085884094,0.20363464079594287
+"Caron mentioned it to me but we did not have time to talk about it.  I will
+talk with her this weekend and see what she has to say.Hope everything is
+going well.","everything is going great.  Sorry I spelled her name incorrectly, I had no
+idea...
+
+When things slow down, I'd like to get together with you and the wife so you
+all can meet Anne.  Maybe lunch one wee","I just caught up with John and he seemed really excited about the weekend, I'm sure you and Caron will have a great time chatting then!",joy,0.13698630136986303,0.014121629834797476,0.37640973925590515,0.12249849106495579
+"Andreas,
+
+Am I entitled to bringing one delegate as a guest, free of charge?
+Some conferences offer such privileges.
+
+Vince
+
+
+
+
+
+""Andreas Simou"" <andreas.simou@garp.com> on 12/04/2000 06:31:37 AM
+
+
+
+
+","Frank,
+
+I assume you want to take advantage of this opportunity.
+Please, confirm.
+
+I shall notify Andreas. 
+
+
+Vince
+
+
+   
+	Enron North America Corp.
+	
+	
+
+
+thanks,
+Frank
+
+
+
+
+Vince J Kaminski@ECT
+
+
+Fran","Vince,
+
+I appreciate you reaching out with your question regarding guest attendance at the GARP 2001 Convention. I was not expecting this inquiry, and I would like to clarify our policy on guest passes. Could you please let me know where you saw this privilege mentioned, as I am not aware of any such offer being extended to our speakers? I will be happy to look into this further and get back to you with a definitive answer.
+
+Regards
+Andreas",surprise,0.13924050632911392,0.014607386896453248,0.5497152209281921,0.15055245092114458
+"> From: Cherry, Brian - TPBKC [SMTP:BCherry@sempra.com]
+> Sent: Wednesday, May 03, 2000 5:34 PM
+> To: Cherry, Brian - TPBKC; AlexanMS@sce.com; paulamirault@aec.ca;
+> david.bayless@utility.com; Tomb@cr","Lad,
+
+In keeping with Section 1.1.3.10 of the settlement regarding direct connect
+the following changes need to be made.
+
+PG7 Line 12 needs to be changed from ""Delivery points are defined as the
+local","Please ensure that the distribution list for this email thread includes all relevant parties, including Tom Lauria, representing Mirant. Thank you.",neutral,0.038461538461538464,0.000754027788165652,0.022275112569332123,0.1614894223632291
+"Please review and let me know if I have misrepresented any counterparties.  If you want me to add comments, send them to me and I will incorporate.
+
+Thanks,
+Stacey
+
+David,
+Just to make sure you know, ","Stacey,
+
+I have reviewed the section on the attachment of counterparties on the master log with a ""Y"" but not on the physical power terminated list.  BP Energy Company is on the physical power termina","Hi Stacey,
+
+Just wanted to confirm that I've reviewed the Power Physical Terminated Transactions spreadsheet and the Termination Reconciliation.xls file you sent over. So far, everything looks good, but I did have a question about one of the counterparties - I'll send over my comments and you can let me know if I've missed anything.
+
+Also, I appreciate the clarification on how the spreadsheet is put together by Melissa from the Master Log and other sources. That helps to ensure we're covering all our trades when moving transactions into the bankruptcy book.
+
+Thanks for your help with this and please let me know if you need anything from me.
+
+Best,
+David",joy,0.17733990147783252,0.01387235276908433,0.5395944118499756,0.29925849884748457
+"Tony, 
+
+Please find attached clean and blacklined versions of the Neosnetworks Master Agreement:
+
+ 		 
+(clean)				(blacklined)
+
+If you have any queries regarding this please do not hesitate to contact","Elizabeth and Mark,  thanks for your help in getting our bandwidth master sorted.  We've used the ISDA materials to relook at the formulation of the termination payment.  Could you possibly find it in","Pauline, 
+
+Thanks for sending over the clean and blacklined versions of the Neosnetworks Master Agreement. I'll review these promptly and reach out if I have any questions. Appreciate your help on this.
+
+Best,
+Tony",joy,0.16666666666666663,0.01211840478301735,0.22577226161956787,0.231213749956284
+"Thanks John Monday October 1 will work for me.
+RJ
+
+
+
+
+To recap past conversations, Bloomfield to Gallup flow efficiency has decreased since application of the drag reducing agent last February.  It is",FYI - I spoke with John Sturn yesterday and he is coordinating the pigging of the SJ lateral to see if the efficiency of the drag reducing agent will increase.  He says the pig run will not interrupt ,"That sounds like a great plan, RJ.  I've made a note to ensure the pig is ready to go for the Bloomfield to Gallup run the first week in October, and I'll coordinate with the teams to make any necessary preparations.  I'm looking forward to the conference call on the afternoon of Monday, October 1, to review the status.  If there's anything specific you'd like me to cover during the call, please let me know.",joy,0.19310344827586207,0.018416055565320177,0.30210360884666443,0.23411369447906813
+"> did you buy any enron in the 60s?
+>","yes,@68. Your inheritance is @ risk.","???  Enron in the 60s?  I don't think the company even existed back then, let alone was a publicly traded stock.  What's the story here?  You've got me curious!  DF",surprise,0.0,0.0,0.05717457830905914,0.07923428886570036
+"Importance:	High
+Sensitivity:	Confidential
+
+Wes Colwell held a floor meeting yesterday where he announced what he thought the severance packages would look like, 1 1/2 weeks for each year of service a","You should indicate that the severance plan is subject to the approval of the Enron Corp. Board of Directors.  We do have a plan in place, but we haven't terminated any employees under that plan  in t",Estalee - I have reviewed the proposed announcement and it looks fine.  Please proceed with sending it out to those who attended Wes Colwell's meeting to clarify the status of the Severance Plan.  Let me know if you need any further assistance.,neutral,0.14285714285714288,0.015521864655076423,0.6367708444595337,0.280187308408418
+"rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads ","me thinks you missed a 9
+
+
+
+
+""Eva Pao"" <epao@mba2002.hbs.edu> on 05/13/2001 02:58:28 PM
+Please respond to <epao@mba2002.hbs.edu>
+
+
+1.99999999999999999999999999999999999","I've got to say, that's a pretty interesting game you're proposing. I'm not sure I fully understand the rules, so let me get this straight - if I flip heads, I get $1, and then each subsequent heads doubles my money, but as soon as I flip tails, the game is over and I walk away with whatever I've got? What's the catch, and what kind of bid are you thinking? Are you looking for me to pay to play, or are you offering me a chance to play against you for a fee?",surprise,0.078125,0.005031073738388667,-0.03303045406937599,0.1210152730345726
+"Dear Mr. Krapels:
+
+Thank you for requesting guest access to EnronOnLine.  Unfortunately, we are
+unable to give you quest access at this time.
+EnronOnLine is exclusively for those companies who can tra","Louise,
+
+It would be a good commercial for Enron. What can we do to help him and 
+get free publicity?
+
+Vince
+
+
+01:40 PM ---------------------------
+
+
+ekrapels <ekrapels@esaibos.com> on 01/18/2000 12:0","Dear Ms. Greif:
+
+Thank you for your prompt response regarding my request for guest access to EnronOnLine. I appreciate your explanation of the criteria for access and understand that it's exclusively for companies that transact wholesale energy commodities and related products.
+
+I also appreciate you forwarding my inquiry to the Public Relations Department, and I look forward to the possibility of discussing my project, ""A Guide to Electricity Hedging"" with them.
+
+Thank you again for your assistance and please give my best regards to your team.
+
+Best regards,
+Mr. Krapels",joy,0.16483516483516483,0.02473332304947742,0.5727726221084595,0.2560013941090022
+"Hi Stephanie,
+
+Someone in Tana's office told me you are the contact person for new NDA's.  If you are not the person, could you please contact me at 5-4079?  Here is the email I sent Tana.  Please cal","Mark,
+Please review the attached for Mike Bridges.  I used the same form as was used for the two Mike references below.","Hi Mike,
+
+I was contacted by someone in Tana's office regarding a new NDA, but I wanted to confirm with you directly. Did you intend for me to handle the NDA for the possible sale of EnronOnline functionality to JR Simplot Company? If so, I'd be happy to assist you with drafting a similar NDA to the one we did for Equiva and Louis Dreyfus. Please let me know if you have any questions or if there's anything else I can help you with.
+
+Best regards,
+Stephanie",surprise,0.08928571428571427,0.011054545988629849,0.10799689590930939,0.22410873696208
+"Here's the final conference brochure.  The last panel of the day has a
+comparison of the EEI and the WSPP and what the future holds for each.  If
+you were inclined, having your thoughts on which agree","A house divided against itself cannot stand!
+
+
+
+
+Christian Yoder
+
+
+Very interesting.  We are coming to an inevitable point.  The industry wants 
+a standard agreement.  Agreement is expressed in the si","Dear Andr,
+
+I am thrilled to receive the final conference brochure and grateful for the opportunity to share my thoughts on the EEI and WSPP agreements. The last panel of the day sounds particularly intriguing, and I would be delighted to participate in the discussion. I will definitely take you up on your offer to attend the entire conference for free if I were to speak.
+
+I will also make sure to pass the brochure along to my counterparts in the west who may benefit from attending. Your efforts in arranging additional rooms at the Four Seasons or the Mariott are much appreciated, and I'm sure that will be a big help to those who are interested in attending.
+
+Thanks again for your enthusiasm and for putting together what promises to be a fantastic conference. I look forward to hearing from you soon.
+
+Best regards,
+Andy",joy,0.1385281385281385,0.010813588542609314,0.3801463544368744,0.303431792982987
+"Mark:
+
+I have received the fully executed copies of the ETA. Kindly forward me your mailing address; I will forward an original to you.
+
+Thank you.
+
+  Annette Rosario
+  Deutsche Bank
+  Legal Division
+","Annette -
+
+You can forward them to my attention c/o Enron Corp., 1400 Smith Street, Houston, Texas 77002.  
+
+Thanks.
+
+Mark","Annette: 
+
+Thanks for letting me know that you've received the fully executed copies of the ETA.  My mailing address is 1400 Smith Street, Houston, TX 77002.  I would appreciate it if you could forward an original to me at your earliest convenience.  Thanks again.
+
+Mark",joy,0.30303030303030304,0.060529150006732486,0.4825948476791382,0.26201259552203504
