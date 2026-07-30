@@ -1,0 +1,7 @@
+detected_emotion,count,rougeL,bleu,content_sim,style_sim
+anger,11,0.091,0.007,0.268,0.158
+fear,3,0.119,0.012,0.38,0.25
+joy,213,0.115,0.011,0.355,0.204
+neutral,149,0.1,0.012,0.323,0.205
+sadness,26,0.116,0.011,0.367,0.172
+surprise,98,0.11,0.012,0.309,0.178
