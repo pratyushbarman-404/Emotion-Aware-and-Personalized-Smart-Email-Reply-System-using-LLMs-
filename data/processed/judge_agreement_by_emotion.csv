@@ -1,0 +1,7 @@
+detected_emotion,n,llama_avg,mistral_avg,mean_abs_diff,exact_agreement_pct
+anger,11,3.91,3.36,1.27,45.45
+fear,3,4.67,4.0,0.67,33.33
+joy,213,3.14,3.24,0.59,46.48
+neutral,149,4.65,4.6,0.23,82.55
+sadness,26,3.54,4.19,0.81,34.62
+surprise,98,4.04,3.71,0.59,54.08
